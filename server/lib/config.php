@@ -16,7 +16,11 @@ function cp_config(): array
         return $config;
     }
 
-    $root = dirname(__DIR__, 2);
+    // Layout root is the private/application directory containing the backend.
+    // Normal layout: <root>/server/lib/config.php. Direct-copy layout:
+    // <root>/lib/config.php. Both must resolve the same state/config locations.
+    $serverDir = dirname(__DIR__);
+    $root = basename($serverDir) === 'server' ? dirname($serverDir) : $serverDir;
     $defaults = [
         'environment' => 'production',
         'app' => [

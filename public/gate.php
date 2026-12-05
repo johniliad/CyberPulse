@@ -9,7 +9,7 @@ declare(strict_types=1);
  * outside the document root. Non-API requests are therefore rewritten here;
  * bootstrap.php performs the secret check before any file is served.
  */
-require_once __DIR__ . '/../server/bootstrap.php';
+require_once __DIR__ . '/api/server-bootstrap.php';
 
 function cp_gate_not_found(array $config, bool $headOnly): void
 {

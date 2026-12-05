@@ -12,8 +12,8 @@ interface CpStoreInterface
     public function lastPurgeAt(): ?int;
     public function countOpenSessionAttempts(string $ipHash, int $since): int;
     public function recordOpenSessionAttempt(string $ipHash, int $now): void;
-    public function countRateEvents(string $rateKey, string $action, int $since): int;
-    public function recordRateEvent(string $rateKey, string $action, int $now): void;
+    /** Atomically counts matching events since $since and records a new event only when fewer than $limit exist; returns true when recorded. */
+    public function checkAndRecordRateEvent(string $rateKey, string $action, int $since, int $now, int $limit): bool;
     public function createOpenSession(string $sessionHash, int $now, int $expiresAt): void;
     public function findSession(string $sessionHash): ?array;
     public function deleteSession(string $sessionHash): void;
@@ -218,24 +218,20 @@ final class CpFileStore implements CpStoreInterface
         });
     }
 
-    public function countRateEvents(string $rateKey, string $action, int $since): int
+    public function checkAndRecordRateEvent(string $rateKey, string $action, int $since, int $now, int $limit): bool
     {
-        return $this->read(function (array $state) use ($rateKey, $action, $since): int {
+        return $this->transact(function (array &$state) use ($rateKey, $action, $since, $now, $limit): bool {
             $count = 0;
             foreach (($state['rate_events'] ?? []) as $row) {
                 if (($row['rate_key'] ?? null) === $rateKey && ($row['action'] ?? null) === $action && (int) ($row['attempted_at'] ?? 0) >= $since) {
                     $count++;
                 }
             }
-            return $count;
-        });
-    }
-
-    public function recordRateEvent(string $rateKey, string $action, int $now): void
-    {
-        $this->transact(function (array &$state) use ($rateKey, $action, $now): null {
+            if ($count >= $limit) {
+                return false;
+            }
             $state['rate_events'][] = ['id' => cp_uuid(), 'rate_key' => $rateKey, 'action' => $action, 'attempted_at' => $now];
-            return null;
+            return true;
         });
     }
 
@@ -686,17 +682,26 @@ final class CpMySqlStore implements CpStoreInterface
         $stmt->execute(['id' => cp_uuid(), 'hash' => $ipHash, 'at' => $this->dt($now)]);
     }
 
-    public function countRateEvents(string $rateKey, string $action, int $since): int
+    public function checkAndRecordRateEvent(string $rateKey, string $action, int $since, int $now, int $limit): bool
     {
-        $stmt = $this->pdo->prepare('SELECT COUNT(*) FROM cp_rate_events WHERE rate_key = :key AND action = :action AND attempted_at >= :since');
-        $stmt->execute(['key' => $rateKey, 'action' => $action, 'since' => $this->dt($since)]);
-        return (int) $stmt->fetchColumn();
-    }
-
-    public function recordRateEvent(string $rateKey, string $action, int $now): void
-    {
-        $stmt = $this->pdo->prepare('INSERT INTO cp_rate_events (id, rate_key, action, attempted_at) VALUES (:id, :key, :action, :at)');
-        $stmt->execute(['id' => cp_uuid(), 'key' => $rateKey, 'action' => $action, 'at' => $this->dt($now)]);
+        $this->pdo->beginTransaction();
+        try {
+            $count = $this->pdo->prepare('SELECT COUNT(*) FROM cp_rate_events WHERE rate_key = :key AND action = :action AND attempted_at >= :since FOR UPDATE');
+            $count->execute(['key' => $rateKey, 'action' => $action, 'since' => $this->dt($since)]);
+            if ((int) $count->fetchColumn() >= $limit) {
+                $this->pdo->commit();
+                return false;
+            }
+            $insert = $this->pdo->prepare('INSERT INTO cp_rate_events (id, rate_key, action, attempted_at) VALUES (:id, :key, :action, :at)');
+            $insert->execute(['id' => cp_uuid(), 'key' => $rateKey, 'action' => $action, 'at' => $this->dt($now)]);
+            $this->pdo->commit();
+            return true;
+        } catch (Throwable $e) {
+            if ($this->pdo->inTransaction()) {
+                $this->pdo->rollBack();
+            }
+            throw $e;
+        }
     }
 
     public function createOpenSession(string $sessionHash, int $now, int $expiresAt): void
@@ -827,13 +832,16 @@ final class CpMySqlStore implements CpStoreInterface
         $this->pdo->beginTransaction();
         try {
             $locked = $this->payloadByAssessment($assessmentId, true);
+            $migratingLegacy = ($locked['payload'] ?? null) === null;
             $payload = $this->buildPayload($assessmentId, $organizationId, $locked['payload'] ?? null);
             if ($payload === null) {
                 throw new CpApiException('NOT_FOUND', 'Organization profile not found', 404);
             }
             $payload['profile'] = $profile;
             $this->savePayload($assessmentId, $payload);
-            $this->scrubLegacyPlaintext($assessmentId, $organizationId);
+            if ($migratingLegacy) {
+                $this->scrubLegacyPlaintext($assessmentId, $organizationId);
+            }
             $touch = $this->pdo->prepare('UPDATE cp_assessments SET updated_at = :now WHERE id = :id');
             $touch->execute(['now' => $this->dt($now), 'id' => $assessmentId]);
             $this->pdo->commit();
@@ -869,13 +877,16 @@ final class CpMySqlStore implements CpStoreInterface
                 throw new CpApiException('NOT_FOUND', 'Assessment not found', 404);
             }
             $organizationId = (string) $stored['row']['organization_id'];
+            $migratingLegacy = ($stored['payload'] ?? null) === null;
             $payload = $this->buildPayload($assessmentId, $organizationId, $stored['payload'] ?? null);
             if ($payload === null) {
                 throw new CpApiException('NOT_FOUND', 'Assessment not found', 404);
             }
             $payload['answers'][$questionCode] = ['option_code' => $optionCode, 'answered_at' => $now];
             $this->savePayload($assessmentId, $payload);
-            $this->scrubLegacyPlaintext($assessmentId, $organizationId);
+            if ($migratingLegacy) {
+                $this->scrubLegacyPlaintext($assessmentId, $organizationId);
+            }
             $touch = $this->pdo->prepare('UPDATE cp_assessments SET updated_at = :now WHERE id = :id');
             $touch->execute(['now' => $this->dt($now), 'id' => $assessmentId]);
             $this->pdo->commit();
@@ -902,6 +913,7 @@ final class CpMySqlStore implements CpStoreInterface
                 return false;
             }
             $organizationId = (string) $stored['row']['organization_id'];
+            $migratingLegacy = ($stored['payload'] ?? null) === null;
             $payload = $this->buildPayload($assessmentId, $organizationId, $stored['payload'] ?? null);
             if ($payload === null) {
                 throw new CpApiException('NOT_FOUND', 'Assessment not found', 404);
@@ -912,7 +924,9 @@ final class CpMySqlStore implements CpStoreInterface
                 'controls' => array_values($controls),
             ];
             $this->savePayload($assessmentId, $payload);
-            $this->scrubLegacyPlaintext($assessmentId, $organizationId);
+            if ($migratingLegacy) {
+                $this->scrubLegacyPlaintext($assessmentId, $organizationId);
+            }
             $complete = $this->pdo->prepare("UPDATE cp_assessments SET status = 'completed', completed_at = :completed, updated_at = :updated WHERE id = :id");
             $complete->execute(['completed' => $this->dt($now), 'updated' => $this->dt($now), 'id' => $assessmentId]);
             $this->pdo->commit();

@@ -33,7 +33,7 @@ return [
         // Use MySQL in production when available. If no DSN is configured the
         // atomic file store outside the document root is used instead.
         'driver' => 'auto',
-        'filePath' => '/home/USER/cyberpulse-state/cyberpulse-state.json',
+        'filePath' => '/home/USER/cyberpulse-private/state/cyberpulse-state.json',
     ],
     'db' => [
         'dsn' => 'mysql:host=localhost;dbname=iliadis_cyberpulse;charset=utf8mb4',

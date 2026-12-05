@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-require_once dirname(__DIR__, 2) . '/server/bootstrap.php';
+require_once __DIR__ . '/server-bootstrap.php';
 
 cp_endpoint($cpConfig, function () use ($cpConfig): array {
     $configured = (string) ($cpConfig['cron']['token'] ?? '');

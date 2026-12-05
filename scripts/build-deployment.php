@@ -9,7 +9,7 @@ declare(strict_types=1);
  *
  * Output: build/deploy/cyberpulse-<version>/
  *   app/public/  PHP endpoints + built SPA; this becomes the subdomain document root
- *   app/server/  private PHP backend/model; upload beside public/ in cyberpulse-app
+ *   app/server/  private PHP backend/model; upload to ~/cyberpulse-private/server
  *   database-install.sql
  *   config.example.php
  *   cron.txt / README.txt
@@ -75,6 +75,20 @@ if (!is_file($root . '/server/model/nis2-model-v1_1.json')) {
     fail_build('the immutable scoring model is missing');
 }
 
+// Verification gate: never package a stale CSP hash or a drifted scoring model.
+// verify-csp reads the built public/index.html, so it runs after the build preflight above.
+foreach (['tests/verify-model.php', 'tests/verify-csp.php'] as $verifier) {
+    $verifyOutput = [];
+    $verifyExit = 0;
+    exec(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg($root . '/' . $verifier) . ' 2>&1', $verifyOutput, $verifyExit);
+    if ($verifyExit !== 0) {
+        fwrite(STDERR, implode("
+", $verifyOutput) . "
+");
+        fail_build("{$verifier} failed; refusing to package a deployment artifact");
+    }
+}
+
 $out = $root . '/build/deploy/cyberpulse-' . $version;
 remove_tree($out);
 mkdir($out, 0755, true);
@@ -99,11 +113,14 @@ CyberPulse cPanel deployment artifact
 =====================================
 
 1. Create or edit the cyberpulse.iliadis.net subdomain in cPanel and set its
-   document root to:  /home/USER/cyberpulse-app/public
-2. Upload the contents of app/ into /home/USER/cyberpulse-app/ so the host has:
-      /home/USER/cyberpulse-app/public/...
-      /home/USER/cyberpulse-app/server/...
-   Do not put server/ inside the document root.
+   document root to:  /home/USER/public_html/cyberpulse
+2. Upload the contents of app/public/ directly into /home/USER/public_html/cyberpulse/.
+   Upload the app/server/ directory into the private directory so the host has:
+      /home/USER/public_html/cyberpulse/...
+      /home/USER/cyberpulse-private/server/...
+   Do not put server/ inside the document root. The public API automatically
+   locates the private backend in that layout; the legacy sibling layout and
+   ~/cyberpulse-private/bootstrap.php are also supported.
 3. Create a MySQL database and least-privilege user in cPanel, then import
    database-install.sql with phpMyAdmin. If upgrading an existing v1.1 installation,
    run database-migrate-v1_2.sql once instead of reinstalling existing tables.
@@ -121,6 +138,8 @@ CyberPulse cPanel deployment artifact
 6. Add the cron entry from cron.txt, substituting that token.
 7. Verify:
       https://cyberpulse.iliadis.net/api/health.php
+   If it returns INTERNAL, check the cPanel/PHP error log for cyberpulse_config_error;
+   the log names the missing/invalid configuration keys without exposing secret values.
       https://cyberpulse.iliadis.net/
 
 URL strategy: public informational pages are path-based (/, /about,

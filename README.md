@@ -18,7 +18,7 @@ This repository is a rebuild of the Lovable/TanStack/Supabase implementation usi
 - Open-session creation is rate-limited by salted client-IP hash.
 - Explicit end-session deletion, fresh-start deletion, expiry purge and immutable post-completion results are enforced server-side.
 - Open assessments are protected by Cloudflare Turnstile, verified server-side.
-- Production dynamic and static traffic requires a Cloudflare-injected `X-Origin-Secret` header. The secret is compared by PHP using configuration outside the document root; direct-origin requests without it receive a generic 404.
+- Production dynamic and static traffic requires a Cloudflare-injected `X-Origin-Secret` header. The PHP backend may be installed outside the document root at `~/cyberpulse-private/server`; the public endpoints auto-detect that private layout and the legacy sibling layout. The secret is compared by PHP using configuration outside the document root; direct-origin requests without it receive a generic 404.
 - The immutable assessment model is hash-verified before use.
 - Assessment mutation/read endpoints accept JSON POSTs only and, in production, require the `X-CyberPulse-Request: 1` custom header as a CSRF/cross-site posting control. The public health and Turnstile-site-key endpoints are read-only GET endpoints.
 - `/.well-known/security.txt` publishes the responsible-disclosure contact and expiry. No raw IP addresses, plaintext sessions or client-supplied scoring values are persisted. Organization profiles, answers and results are encrypted by the application before storage; operational timestamps/status values and cryptographic hashes remain plaintext.

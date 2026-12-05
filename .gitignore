@@ -5,6 +5,12 @@ public/assets/
 public/index.html
 public/cyberpulse-share.jpg
 public/favicon.ico
+public/cyberpulse-card.webp
+public/cyberpulse-hero.jpg
+public/privacy.html
+public/robots.txt
+public/sitemap.xml
+public/fonts/
 
 # Runtime state, local configuration, secrets and deployment output
 state/*.json

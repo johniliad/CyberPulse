@@ -30,17 +30,17 @@ Do not deploy `frontend/node_modules`, `tests`, local `state/*.json` or local co
 In cPanel, create or edit the `cyberpulse.iliadis.net` subdomain and set its document root to:
 
 ```text
-/home/USER/cyberpulse-app/public
+/home/USER/public_html/cyberpulse
 ```
 
 Upload the artifact so the account contains:
 
 ```text
-/home/USER/cyberpulse-app/public/     API endpoints + SPA + static files
-/home/USER/cyberpulse-app/server/     PHP implementation + immutable model
+/home/USER/public_html/cyberpulse/          API endpoints + SPA + static files
+/home/USER/cyberpulse-private/server/      PHP implementation + immutable model
 ```
 
-The important invariant is that `server/` is a sibling of `public/`, not inside it. The endpoint files resolve the backend as `../server`, so no generated host paths or PHP shims are required.
+The important invariant is that `server/` is outside the document root. Copy the artifact `app/public/` contents directly into `public_html/cyberpulse/` and the artifact `app/server/` directory to `cyberpulse-private/server/`. The public endpoints automatically locate the backend in `~/cyberpulse-private/server`, `~/cyberpulse-private/app/server`, `~/cyberpulse-private` when the server contents are placed there directly, or the legacy sibling layout. `CYBERPULSE_SERVER_PATH` may be set to the server directory or private parent when a nonstandard layout is unavoidable.
 
 
 ## 2a. URL strategy and rewrite expectations
@@ -174,10 +174,11 @@ There is currently no online migration runner. If the schema changes, add a numb
 
 | Symptom | Likely cause | Check |
 | --- | --- | --- |
-| `INTERNAL` JSON error on every API call | Missing/incorrect config path or database credentials | Create `~/cyberpulse-config/config.php`; verify DSN/user/password |
+| `INTERNAL` JSON error on every API call | Missing/incomplete config, unsupported PHP version or incorrect config path | Check cPanel/PHP error log for `cyberpulse_config_error`; it names the missing keys without exposing secret values. Create/fix `~/cyberpulse-config/config.php` and verify PHP 8.2+ |
 | `api/health.php` shows `"storage":"file"` instead of `"mysql"` | DSN empty or invalid; fallback engaged | Correct `db.dsn`; do not rely on file storage for high-traffic production |
 | Human check never passes | Wrong/missing Turnstile secret or domain mismatch | Verify widget hostname and both keys |
-| 404/403 for every page | Document root not set to `cyberpulse-app/public` or `.htaccess` missing | Check subdomain document root and hidden-file upload |
+| 404/403 for every page | Document root not set to `public_html/cyberpulse` or `.htaccess` missing | Check subdomain document root and hidden-file upload |
+| cPanel default page, `cgi-sys/defaultwebpage.cgi` or a hosting-provider redirect on the subdomain | Subdomain DNS/vhost does not map to the cPanel account/document root | Create or correct the subdomain in cPanel, point its document root exactly to `/home/USER/public_html/cyberpulse`, then verify DNS/proxying |
 | Results endpoint says session expired | Two-hour access lifetime elapsed or user started fresh | Expected behavior; data minimization |
 | Cron returns 404 | Wrong/missing `X-CyberPulse-Cron` header or GET instead of POST | Match the token exactly; do not put it in the URL |
 | CSP blocks the JSON-LD script | `frontend/index.html` structured-data block changed without updating its CSP hash | Recalculate the SHA-256 hash and update `public/.htaccess` |

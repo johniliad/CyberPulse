@@ -7,6 +7,7 @@ import { getSessionToken, getToken, setAssessmentToken } from '../lib/storage';
 import { hrefFor, navigate } from '../lib/router';
 import { QUESTION_GUIDANCE } from '../lib/question-guidance';
 import { useStoredExpiryState } from '../lib/session';
+import { drainSaves, enqueueSave } from '../lib/save-queue';
 
 type SaveState = 'idle' | 'saving' | 'saved' | 'error';
 
@@ -79,9 +80,6 @@ function InlineProfileEditor({ initial, onCancel, onSaved }: { initial: Organiza
   );
 }
 
-const sharedSaveQueue: { current: Promise<unknown> } = { current: Promise.resolve() };
-const pendingSaves = new Set<Promise<unknown>>();
-
 export function QuestionPage({ id, index }: { id: string; index: number }) {
   const questionIndex = index - 1;
   const question = QUESTIONS[questionIndex];
@@ -149,10 +147,10 @@ export function QuestionPage({ id, index }: { id: string; index: number }) {
       return Promise.reject(new Error('no session'));
     }
     setSaveState('saving');
-    const promise = sharedSaveQueue.current
-      .catch(() => undefined)
-      .then(() => withRetry(() => api.saveAnswer(id, value, question.code, option)))
-      .then(() => setSaveState('saved'))
+    return enqueueSave(() => withRetry(() => api.saveAnswer(id, value, question.code, option)))
+      .then(() => {
+        setSaveState('saved');
+      })
       .catch((error) => {
         const kind = errorKind(error);
         if (kind === 'expired' || kind === 'notfound') setFatal(kind);
@@ -160,11 +158,6 @@ export function QuestionPage({ id, index }: { id: string; index: number }) {
         setSaveState('error');
         throw error;
       });
-    sharedSaveQueue.current = promise;
-    const tracked = promise.catch(() => undefined);
-    pendingSaves.add(tracked);
-    void tracked.finally(() => pendingSaves.delete(tracked));
-    return promise;
   };
 
   useEffect(() => {
@@ -194,7 +187,7 @@ export function QuestionPage({ id, index }: { id: string; index: number }) {
     setCalcState('running');
     setCalcMessage(null);
     try {
-      if (pendingSaves.size) await Promise.all([...pendingSaves]);
+      await drainSaves();
       if (saveState === 'error') await persist(assessment.answers[question.code] as OptionCode);
       await withRetry(() => api.calculate(id, value), 2);
       navigate({ name: 'results', id });
@@ -228,8 +221,8 @@ export function QuestionPage({ id, index }: { id: string; index: number }) {
   const progress = Math.round((answered / QUESTIONS.length) * 100);
 
   return (
-    <AppShell>
-      <section className="cp-section">
+    <AppShell wide>
+      <section className="cp-section cp-section--workflow">
         <div className="cp-question-wrap">
           <div className="cp-progress" aria-label={`Question ${index} of ${QUESTIONS.length}`}>
             <div className="cp-progress-top">
@@ -240,7 +233,15 @@ export function QuestionPage({ id, index }: { id: string; index: number }) {
               <div className={`cp-progress-fill cp-w-${progress}`} />
             </div>
           </div>
-          <div className="cp-btn-row cp-flex-end cp-mb-1">
+          <div className="cp-question-tools">
+            <details className="cp-question-jump">
+              <summary>Jump to question</summary>
+              <nav className="cp-question-map" aria-label="Jump to question">
+                {QUESTIONS.map((item, number) => (
+                  <a key={item.code} href={hrefFor({ name: 'question', id, index: number + 1 })} aria-current={number + 1 === index ? 'step' : undefined} className={answers[item.code] ? 'is-answered' : ''}>{number + 1}</a>
+                ))}
+              </nav>
+            </details>
             <button type="button" className="cp-btn cp-btn--secondary cp-btn--small" onClick={() => setEditingProfile((value) => !value)} aria-expanded={editingProfile} disabled={!assessment.profile || expiryState.expired}>{editingProfile ? 'Close profile editor' : 'Edit profile'}</button>
           </div>
           {editingProfile && assessment.profile ? <InlineProfileEditor initial={assessment.profile} onCancel={() => setEditingProfile(false)} onSaved={saveProfile} /> : null}
@@ -252,14 +253,6 @@ export function QuestionPage({ id, index }: { id: string; index: number }) {
 
           <ExpiryNotice state={expiryState} />
           <a className="skip-link cp-question-skip" href="#answer-options">Skip to answer options</a>
-          <details className="cp-question-jump">
-            <summary>Jump to question</summary>
-            <nav className="cp-question-map" aria-label="Jump to question">
-              {QUESTIONS.map((item, number) => (
-                <a key={item.code} href={hrefFor({ name: 'question', id, index: number + 1 })} aria-current={number + 1 === index ? 'step' : undefined} className={answers[item.code] ? 'is-answered' : ''}>{number + 1}</a>
-              ))}
-            </nav>
-          </details>
           <section className="cp-surface cp-question-card" aria-labelledby="question-title">
             <p className="cp-eyebrow">{question.code} · {question.title}</p>
             <h1 id="question-title">{question.question}</h1>

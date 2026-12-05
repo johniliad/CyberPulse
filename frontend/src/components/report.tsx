@@ -466,7 +466,7 @@ export function MethodologyContent({ result }: { result?: AssessmentResult }) {
   );
 }
 
-function downloadFile(filename: string, content: string, type: string): void {
+function downloadFile(filename: string, content: BlobPart, type: string): void {
   const url = URL.createObjectURL(new Blob([content], { type }));
   const link = document.createElement('a');
   link.href = url;
@@ -483,7 +483,7 @@ function exportJson(result: AssessmentResult, profile: OrganizationProfile | nul
 
 function exportCsv(result: AssessmentResult): void {
   const rows = [['domain_code','domain','score','status'], ...result.domains.map((domain) => [domain.code, domain.name, domain.score === null ? 'N/A' : fmt(domain.score), domain.is_critical_gap ? 'Critical gap' : STATUS_LABELS[domainStatus(domain)]])];
-  downloadFile(`cyberpulse-${result.assessment_id}-domains.csv`, rows.map((row) => row.map((cell) => `"${String(cell).replaceAll('"','""')}"`).join(',')).join('\n'), 'text/csv');
+  downloadCsv(`cyberpulse-${result.assessment_id}-domains.csv`, rows);
 }
 
 function csvEscape(value: unknown): string {
@@ -491,7 +491,7 @@ function csvEscape(value: unknown): string {
 }
 
 function downloadCsv(filename: string, rows: unknown[][]): void {
-  downloadFile(filename, rows.map((row) => row.map(csvEscape).join(',')).join('\n'), 'text/csv');
+  downloadFile(filename, '\uFEFF' + rows.map((row) => row.map(csvEscape).join(',')).join('\n'), 'text/csv;charset=utf-8');
 }
 
 async function exportPdf(result: AssessmentResult, profile: OrganizationProfile | null, answers: Record<string, string>, includeAnswers: boolean, includeControlAppendix: boolean): Promise<void> {
@@ -612,14 +612,7 @@ async function exportPdf(result: AssessmentResult, profile: OrganizationProfile 
 
   doc.end();
   const blob = await output;
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = `cyberpulse-${result.assessment_id}-report.pdf`;
-  link.style.display = 'none';
-  document.body.appendChild(link);
-  link.click();
-  window.setTimeout(() => { link.remove(); URL.revokeObjectURL(url); }, 1000);
+  downloadFile(`cyberpulse-${result.assessment_id}-report.pdf`, blob, 'application/pdf');
 }
 
 async function copyExecutiveSummary(result: AssessmentResult, company: string): Promise<boolean> {

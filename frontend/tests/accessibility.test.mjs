@@ -366,6 +366,57 @@ async function main() {
       }
       await page.close();
     });
+
+    await runTest('review awaits in-flight answer saves before calculation', async () => {
+      const sessionData = await post(base, 'start-session.php', { previousSessions: [], turnstileToken: 'dev-bypass' });
+      const session = sessionData.session;
+      const profile = {
+        name: 'Save Race Regression Org',
+        entity_type: 'Important',
+        ai_use: 'Yes',
+        ot_iot_iomt_use: 'Unsure',
+        software_development: 'No',
+        cloud_dependency: 'Medium',
+      };
+      const { id } = await post(base, 'create-assessment.php', { session, profile });
+      for (let index = 1; index <= 24; index += 1) {
+        await post(base, 'save-answer.php', { id, token: session, question: `Q${String(index).padStart(2, '0')}`, option: 'C' });
+      }
+      const page = await pageAt(`${base}/`);
+      await injectSession(page, base, { session, id });
+      await page.goto(`${base}/#/assessment/${id}/question/25`, { waitUntil: 'networkidle0' });
+      await page.waitForSelector('input[name="question-Q25"]', { timeout: 10000 });
+      // Hold every save-answer POST in flight for 1200ms so navigation to the
+      // review deterministically happens while the final save is still pending.
+      await page.setRequestInterception(true);
+      page.on('request', (request) => {
+        if (request.method() === 'POST' && request.url().includes('/api/save-answer.php')) {
+          setTimeout(() => request.continue().catch(() => undefined), 1200);
+        } else {
+          request.continue().catch(() => undefined);
+        }
+      });
+      await page.evaluate(() => {
+        const input = document.querySelector('input[name="question-Q25"][value="C"]');
+        if (!(input instanceof HTMLInputElement)) throw new Error('Q25 option C input missing');
+        input.click();
+      });
+      await page.evaluate((assessmentId) => { location.hash = `#/assessment/${assessmentId}/review`; }, id);
+      // Without the drain the review renders while the save is still in flight,
+      // shows the last answer as missing and never enables the confirm button.
+      await page.waitForFunction(() => {
+        const confirm = [...document.querySelectorAll('button')].find((button) => button.innerText.includes('Confirm and calculate'));
+        return Boolean(confirm) && !confirm.disabled;
+      }, { timeout: 15000 });
+      await page.evaluate(() => {
+        const confirm = [...document.querySelectorAll('button')].find((button) => button.innerText.includes('Confirm and calculate'));
+        confirm.click();
+      });
+      await page.waitForFunction(() => location.hash.includes('/results') && document.body.innerText.includes('Cybersecurity readiness score'), { timeout: 30000 });
+      const q25 = await post(base, 'get-assessment.php', { id, token: session }).catch(() => null);
+      if (q25 && q25.answers?.Q25 !== 'C') throw new Error(`Q25 answer missing or wrong after calculation: ${q25?.answers?.Q25 ?? 'none'}`);
+      await page.close();
+    });
   } catch (error) {
     if (phpLog.trim()) console.error(`PHP server log tail:\n${phpLog.slice(-2500)}`);
     throw error;

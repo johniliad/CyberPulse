@@ -41,10 +41,9 @@ function cp_rate_limit(array $config, CpStoreInterface $store, string $action): 
     $window = max(60, (int) ($rate['windowSeconds'] ?? 600));
     $now = time();
     $key = CpHttp::clientIpHash($config);
-    if ($store->countRateEvents($key, $action, $now - $window) >= $limit) {
+    if (!$store->checkAndRecordRateEvent($key, $action, $now - $window, $now, $limit)) {
         throw new CpApiException('RATE_LIMITED', 'Too many requests. Try again later.', 429);
     }
-    $store->recordRateEvent($key, $action, $now);
 }
 
 function cp_valid_session_token(mixed $value): string

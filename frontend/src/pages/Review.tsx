@@ -5,6 +5,7 @@ import { ANSWER_OPTIONS, QUESTIONS, type OrganizationProfile } from '../lib/mode
 import { getSessionToken, getToken, setAssessmentToken } from '../lib/storage';
 import { hrefFor, navigate } from '../lib/router';
 import { useStoredExpiryState } from '../lib/session';
+import { drainSaves } from '../lib/save-queue';
 
 type ReviewState =
   | { kind: 'loading' }
@@ -43,7 +44,8 @@ export function ReviewPage({ id }: { id: string }) {
       return;
     }
     setState({ kind: 'loading' });
-    retry(() => api.getAssessment(id, value))
+    drainSaves()
+      .then(() => retry(() => api.getAssessment(id, value)))
       .then((assessment) => {
         if (assessment.status === 'completed') {
           navigate({ name: 'results', id });
@@ -77,6 +79,7 @@ export function ReviewPage({ id }: { id: string }) {
     setBusy(true);
     setMessage(null);
     try {
+      await drainSaves();
       await retry(() => api.calculate(id, value));
       navigate({ name: 'results', id });
     } catch (error) {
