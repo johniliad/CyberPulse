@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy & data retention — CyberPulse</title>
+  <meta name="description" content="CyberPulse privacy and data retention notice.">
+  <link rel="stylesheet" href="/404.css">
+</head>
+<body>
+  <main>
+    <p>CyberPulse</p>
+    <h1>Privacy & data retention</h1>
+    <p>CyberPulse does not use accounts, analytics, advertising cookies, or client-side persistent tracking. Cloudflare Turnstile is used to reduce automated abuse and is processed by Cloudflare under its own service terms.</p>
+    <p>The organization name, profile selections, answers and calculated results you enter are stored server-side so the assessment can be autosaved, resumed in the same browser tab, calculated and displayed. They are stored only for the life of the assessment.</p>
+    <p>Access normally lasts up to two hours by default. Expired assessment data becomes eligible for deletion and is removed when automatic cleanup runs — either during relevant application activity or through the scheduled cleanup job. Starting a fresh assessment also deletes prior assessment data owned by the access tokens available to that browser tab; legacy tokens stored persistently by earlier versions are included when present. You can use the explicit delete action in the application to delete the current assessment sooner.</p>
+    <p>Session tokens are stored only as cryptographic hashes. Verification attempts are rate-limited using a salted hash of the client IP address; the raw IP address is not stored in the application database or state store. Attempt records are retained only for the abuse-prevention window and then deleted when cleanup runs. Web-server, hosting and Cloudflare infrastructure may process network metadata under their own privacy terms.</p>
+    <p>Printing or saving a PDF happens locally in your browser. JSON, CSV and copied-summary exports are also created locally at your request. Anyone with access to those exported files or clipboard contents can read them, so store and share them appropriately.</p>
+    <p>CyberPulse is operated as an independent iliadis.net application. For privacy questions, use the contact details published at <a href="https://www.iliadis.net/">iliadis.net</a>.</p>
+    <p><a href="/">Return to CyberPulse</a></p>
+      <h2>Encryption and backups</h2>
+    <p>Organization profile details, answers and stored results are encrypted by the application before being written to the database or state store. Operational identifiers, timestamps, status values and cryptographic hashes are not encrypted because they are needed to operate expiry, deletion and access control. Encryption reduces exposure from database copies, but it is not a guarantee against compromise of the application server or the separately stored encryption key.</p>
+    <p>Application deletion removes data from the live database or state store. Hosting, database or server backups operated outside the application may retain encrypted or legacy plaintext copies until those backups rotate. Check the backup retention policy of the hosting environment when assessing the effective deletion period.</p>
+  </main>
+</body>
+</html>

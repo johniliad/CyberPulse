@@ -1,0 +1,24 @@
+# Dependencies and build output
+node_modules/
+frontend/node_modules/
+public/assets/
+public/index.html
+public/cyberpulse-share.jpg
+public/favicon.ico
+
+# Runtime state, local configuration, secrets and deployment output
+state/*.json
+state/*.lock
+config.local.php
+*.env
+.env
+.env.*
+!.env.example
+build/deploy/
+build/*.zip
+
+# Logs, caches and OS noise
+*.log
+.DS_Store
+Thumbs.db
+.phpunit.cache/

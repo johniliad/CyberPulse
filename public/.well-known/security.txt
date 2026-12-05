@@ -1,0 +1,4 @@
+Contact: mailto:john@iliadis.net
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://cyberpulse.iliadis.net/.well-known/security.txt

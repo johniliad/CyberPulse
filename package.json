@@ -1,0 +1,22 @@
+{
+  "name": "cyberpulse",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "CyberPulse \u2014 executive cybersecurity readiness estimate. React/Vite frontend and PHP API backend.",
+  "license": "Apache-2.0",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "typecheck": "npm --prefix frontend run typecheck",
+    "test:php": "php tests/run.php",
+    "test": "php tests/run.php",
+    "verify:php-syntax": "php tests/verify-syntax.php",
+    "verify:model": "php tests/verify-model.php",
+    "check": "npm run verify:php-syntax && npm run verify:model && npm run test:php && npm run build && npm run verify:csp && npm run test:a11y",
+    "build:deploy": "php scripts/build-deployment.php",
+    "verify:csp": "php tests/verify-csp.php",
+    "test:a11y": "npm --prefix frontend run test:a11y",
+    "audit:prod": "npm --prefix frontend audit --omit=dev --audit-level=high"
+  }
+}

@@ -1,0 +1,3475 @@
+{
+  "assessment_model": {
+    "model_key": "nis2_executive_rapid_v1_1",
+    "version": "1.2.0",
+    "source_workbook": "NIS2_GapAnalysis.xlsx",
+    "source_control_count": 169,
+    "question_count": 25,
+    "maturity_scale": [
+      0,
+      25,
+      50,
+      75,
+      100
+    ],
+    "status": "proposed_initial_model",
+    "methodology_note": "Initial 25-question inference model; SME validation required. Version 1.2 adds an explicit insufficient-evidence answer excluded from direct maturity scoring.",
+    "name": "NIS2 Executive Rapid Assessment v1.1"
+  },
+  "domains": [
+    {
+      "code": "1",
+      "name": "Top Management Obligations & Accountability"
+    },
+    {
+      "code": "2",
+      "name": "Risk Management Framework"
+    },
+    {
+      "code": "3",
+      "name": "Information Security Policies & Procedures"
+    },
+    {
+      "code": "4",
+      "name": "Roles, Responsibilities & Authorities"
+    },
+    {
+      "code": "5",
+      "name": "Independent Information Security Audit"
+    },
+    {
+      "code": "6",
+      "name": "Compliance Monitoring"
+    },
+    {
+      "code": "7",
+      "name": "Human Resources Security"
+    },
+    {
+      "code": "8",
+      "name": "Hardware & Software Asset Management"
+    },
+    {
+      "code": "9",
+      "name": "Supply Chain Security Management"
+    },
+    {
+      "code": "10",
+      "name": "Identity, Authentication & Access Control"
+    },
+    {
+      "code": "11",
+      "name": "Secure Configuration of Hardware, Software, Services & Networks"
+    },
+    {
+      "code": "12",
+      "name": "Secure Application Development"
+    },
+    {
+      "code": "13",
+      "name": "Change Management"
+    },
+    {
+      "code": "14",
+      "name": "Vulnerability Management & Disclosure"
+    },
+    {
+      "code": "15",
+      "name": "Effectiveness Assessment of Cybersecurity Risk Measures"
+    },
+    {
+      "code": "16",
+      "name": "Network, Infrastructure & Cloud Services Security"
+    },
+    {
+      "code": "17",
+      "name": "Malware Protection"
+    },
+    {
+      "code": "18",
+      "name": "Cybersecurity Training & Awareness"
+    },
+    {
+      "code": "19",
+      "name": "Cryptography"
+    },
+    {
+      "code": "20",
+      "name": "Physical & Environmental Security"
+    },
+    {
+      "code": "21",
+      "name": "Security Incident Management & Reporting Obligations"
+    },
+    {
+      "code": "22",
+      "name": "AI Security"
+    },
+    {
+      "code": "23",
+      "name": "OT, IoT & IoMT Security"
+    },
+    {
+      "code": "24",
+      "name": "Business Continuity & Crisis Management"
+    }
+  ],
+  "questions": [
+    {
+      "code": "Q01",
+      "title": "Board accountability",
+      "question": "How effectively does senior management and the board oversee cybersecurity, approve the security programme, and ensure appropriate resources?",
+      "display_order": 1
+    },
+    {
+      "code": "Q02",
+      "title": "Cyber risk management",
+      "question": "How systematically does your organization identify, assess, treat, document, and periodically reassess cybersecurity risks?",
+      "display_order": 2
+    },
+    {
+      "code": "Q03",
+      "title": "Security policies",
+      "question": "How complete, approved, communicated, and regularly reviewed are your cybersecurity policies and procedures?",
+      "display_order": 3
+    },
+    {
+      "code": "Q04",
+      "title": "Roles & accountability",
+      "question": "How clearly are cybersecurity roles, responsibilities, authorities, and reporting lines defined and maintained?",
+      "display_order": 4
+    },
+    {
+      "code": "Q05",
+      "title": "Independent assurance",
+      "question": "How regularly does an independent party assess your cybersecurity controls, and how effectively are findings remediated?",
+      "display_order": 5
+    },
+    {
+      "code": "Q06",
+      "title": "Compliance monitoring",
+      "question": "How systematically do you monitor compliance with cybersecurity requirements, identify non-conformities, and track corrective actions?",
+      "display_order": 6
+    },
+    {
+      "code": "Q07",
+      "title": "People security",
+      "question": "How mature are personnel screening, onboarding/offboarding, role-based security responsibilities, and disciplinary processes?",
+      "display_order": 7
+    },
+    {
+      "code": "Q08",
+      "title": "Asset management",
+      "question": "How complete and current are your inventories, ownership, classification, lifecycle, and software/hardware management processes?",
+      "display_order": 8
+    },
+    {
+      "code": "Q09",
+      "title": "Supply-chain security",
+      "question": "How effectively do you assess, contractually manage, monitor, and reassess cybersecurity risks from suppliers and service providers?",
+      "display_order": 9
+    },
+    {
+      "code": "Q10",
+      "title": "Identity & access",
+      "question": "How mature are identity lifecycle management, MFA, privileged access, least privilege, access reviews, and authentication controls?",
+      "display_order": 10
+    },
+    {
+      "code": "Q11",
+      "title": "Secure configuration",
+      "question": "How consistently do you establish, enforce, monitor, and review secure configurations across devices, systems, services, and networks?",
+      "display_order": 11
+    },
+    {
+      "code": "Q12",
+      "title": "Secure development",
+      "question": "How well is security integrated into application development, repositories, testing, environments, and release processes?",
+      "display_order": 12
+    },
+    {
+      "code": "Q13",
+      "title": "Change management",
+      "question": "How consistently are changes assessed for risk, approved, tested, documented, and reviewed after implementation?",
+      "display_order": 13
+    },
+    {
+      "code": "Q14",
+      "title": "Vulnerability management",
+      "question": "How effectively do you discover, assess, prioritize, remediate, verify, and document vulnerabilities and security updates?",
+      "display_order": 14
+    },
+    {
+      "code": "Q15",
+      "title": "Control effectiveness",
+      "question": "How systematically do you test cybersecurity controls, measure their effectiveness, perform assessments, and drive remediation?",
+      "display_order": 15
+    },
+    {
+      "code": "Q16",
+      "title": "Network & cloud security",
+      "question": "How mature are your network segmentation, firewalls, IDS/IPS, DNS, email, DDoS, WAF, cloud security, and data-loss protections?",
+      "display_order": 16
+    },
+    {
+      "code": "Q17",
+      "title": "Malware & endpoint security",
+      "question": "How effectively do you protect endpoints and servers against malware, unauthorized software, and advanced threats?",
+      "display_order": 17
+    },
+    {
+      "code": "Q18",
+      "title": "Security awareness",
+      "question": "How regularly and effectively do you train personnel, test awareness, run exercises, and improve security behaviour?",
+      "display_order": 18
+    },
+    {
+      "code": "Q19",
+      "title": "Cryptography & data protection",
+      "question": "How systematically do you use cryptography, manage keys, and protect sensitive data in storage and transit?",
+      "display_order": 19
+    },
+    {
+      "code": "Q20",
+      "title": "Physical security",
+      "question": "How effectively are facilities, critical areas, environmental risks, physical access, monitoring, and equipment protected?",
+      "display_order": 20
+    },
+    {
+      "code": "Q21",
+      "title": "Incident response",
+      "question": "How prepared are you to detect, investigate, contain, recover from, document, and report cybersecurity incidents?",
+      "display_order": 21
+    },
+    {
+      "code": "Q22",
+      "title": "AI security",
+      "question": "How mature are your controls for acceptable AI use, AI-related data/security risks, transparency, logging, and oversight?",
+      "display_order": 22
+    },
+    {
+      "code": "Q23",
+      "title": "OT / IoT / IoMT security",
+      "question": "How effectively do you identify, segment, control, monitor, and secure operational technology, IoT, and medical devices where applicable?",
+      "display_order": 23
+    },
+    {
+      "code": "Q24",
+      "title": "Business continuity & crisis",
+      "question": "How mature are business continuity, disaster recovery, backup, recovery testing, alternate-site, and crisis-management capabilities?",
+      "display_order": 24
+    },
+    {
+      "code": "Q25",
+      "title": "Measurement & continuous improvement",
+      "question": "How effectively does your organization use cybersecurity metrics, assurance results, incidents, risk data, and lessons learned to continuously improve?",
+      "display_order": 25
+    }
+  ],
+  "answer_options": [
+    {
+      "code": "A",
+      "label": "Ad hoc / not established",
+      "maturity": 0,
+      "description": "The capability is largely absent, informal, or reactive."
+    },
+    {
+      "code": "B",
+      "label": "Initial / partly established",
+      "maturity": 25,
+      "description": "Some practices exist, but they are inconsistent, incomplete, or not consistently documented."
+    },
+    {
+      "code": "C",
+      "label": "Defined",
+      "maturity": 50,
+      "description": "A formal process or capability exists and is implemented in material parts of the organization."
+    },
+    {
+      "code": "D",
+      "label": "Managed",
+      "maturity": 75,
+      "description": "The capability is consistently implemented, monitored, and periodically improved."
+    },
+    {
+      "code": "E",
+      "label": "Optimized",
+      "maturity": 100,
+      "description": "The capability is mature, measured, continuously improved, and supported by strong evidence."
+    },
+    {
+      "code": "U",
+      "label": "Don't know / insufficient evidence",
+      "maturity": null,
+      "description": "You do not know or do not have enough evidence to judge this capability. It is excluded from direct maturity scoring and widens the uncertainty range."
+    }
+  ],
+  "controls": [
+    {
+      "control_code": "1.1",
+      "domain_code": "1",
+      "control_text_el": "Ο οργανισμός διαμορφώνει και υλοποιεί, με ευθύνη της ανώτατης διοίκησης, ολοκληρωμένο πρόγραμμα διαχείρισης των κινδύνων κυβερνοασφάλειας, που αποτελείται από πολιτικές, διαδικασίες, ανάθεση ρόλων, αρμοδιοτήτων και ευθυνών, καθώς και από ένα σύνολο τεχνικών, οργανωτικών και επιχειρησιακών μέτρων για την ασφάλεια των συστημάτων δικτύου και επικοινωνιών του.",
+      "weight": 5,
+      "source_row": 6,
+      "applicability": "all"
+    },
+    {
+      "control_code": "1.2",
+      "domain_code": "1",
+      "control_text_el": "Το ανώτατο όργανο διοίκησης της οντότητας εγκρίνει το πρόγραμμα διαχείρισης των κινδύνων κυβερνοασφάλειας και λαμβάνει μέριμνα για τη συνολική υλοποίηση, επίβλεψη, περιοδική αξιολόγηση και συνεχή βελτίωσή του.",
+      "weight": 5,
+      "source_row": 7,
+      "applicability": "all"
+    },
+    {
+      "control_code": "1.3",
+      "domain_code": "1",
+      "control_text_el": "Το ανώτατο όργανο διοίκησης της οντότητας διασφαλίζει ότι παρέχονται οι απαραίτητοι πόροι για την υλοποίηση του προγράμματος διαχείρισης των κινδύνων κυβερνοασφάλειας και για τη λήψη των κατάλληλων και αναλογικών τεχνικών, επιχειρησιακών και οργανωτικών μέτρων διαχείρισης των εν λόγω κινδύνων.",
+      "weight": 5,
+      "source_row": 8,
+      "applicability": "all"
+    },
+    {
+      "control_code": "1.4",
+      "domain_code": "1",
+      "control_text_el": "Το ανώτατο όργανο διοίκησης της οντότητας διασφαλίζει ότι το σύνολο του προσωπικού ενημερώνεται για τις υποχρεώσεις και τις ευθύνες του όσον αφορά στην τήρηση και εφαρμογή της πολιτικής ασφάλειας, των θεματικών πολιτικών ασφάλειας και των συναφών διαδικασιών της οντότητας.",
+      "weight": 5,
+      "source_row": 9,
+      "applicability": "all"
+    },
+    {
+      "control_code": "1.5",
+      "domain_code": "1",
+      "control_text_el": "Το ανώτατο όργανο διοίκησης της οντότητας διασφαλίζει ότι η οικεία οντότητα τηρεί στοιχεία τεκμηρίωσης στην υποδομή της που αφορούν σε έγγραφα ψηφιακής ή φυσικής μορφής (όπως, πολιτικές ασφάλειας και διαδικασίες, πρακτικά διοικητικού συμβουλίου, οικονομικά στοιχεία, συμβάσεις, βεβαιώσεις εκπαίδευσης, διαγράμματα δικτύου, πλάνα επιχειρησιακής συνέχειας, έγγραφα περιοδικής αξιολόγησης μέτρων και διαδικασιών, αναφορές ελέγχων ασφάλειας, μηνύματα ηλεκτρονικού ταχυδρομείου).",
+      "weight": 5,
+      "source_row": 10,
+      "applicability": "all"
+    },
+    {
+      "control_code": "1.6",
+      "domain_code": "1",
+      "control_text_el": "Το ανώτατο όργανο διοίκησης της οντότητας παρακολουθεί σε περιοδική βάση πρόγραμμα εκπαίδευσης για θέματα κυβερνοασφάλειας και διασφαλίζει ότι παρέχεται αντίστοιχο πρόγραμμα και στο προσωπικό της.",
+      "weight": 5,
+      "source_row": 11,
+      "applicability": "all"
+    },
+    {
+      "control_code": "2.1",
+      "domain_code": "2",
+      "control_text_el": "Η οντότητα αναπτύσσει και τηρεί κατάλληλο πλαίσιο για τη διαχείριση των κινδύνων κυβερνοασφάλειας, το οποίο ευθυγραμμίζεται με τη συνολική στρατηγική διαχείρισης των επιχειρηματικών κινδύνων της ή των κινδύνων που προκύπτουν κατά την άσκηση των αρμοδιοτήτων της, εφόσον πρόκειται για οντότητα της περ. στ΄ της παρ. 2 του άρθρου 3 του ν. 5160/2024. Για τη διαμόρφωση του εν λόγω πλαισίου λαμβάνονται υπόψη και οι σχέσεις της οντότητας με τρίτα μέρη, καθώς και με προμηθευτές και παρόχους υπηρεσιών.",
+      "weight": 5,
+      "source_row": 13,
+      "applicability": "all"
+    },
+    {
+      "control_code": "2.2",
+      "domain_code": "2",
+      "control_text_el": "Η οντότητα διενεργεί, σε περιοδική βάση (προτείνεται ετησίως) και με αναλογικό τρόπο, εκτίμηση κινδύνων (risk assessment), εφαρμόζοντας διαδικασίες αναγνώρισης, ανάλυσης και αξιολόγησης των κινδύνων που απειλούν την ασφάλεια των συστημάτων δικτύου και πληροφοριών της. Για την υλοποίηση των εν λόγω διαδικασιών, εφαρμόζονται μεθοδολογίες που βασίζονται σε διεθνή πρότυπα ή / και βέλτιστες πρακτικές.",
+      "weight": 5,
+      "source_row": 14,
+      "applicability": "all"
+    },
+    {
+      "control_code": "2.3",
+      "domain_code": "2",
+      "control_text_el": "Η οντότητα αναπτύσσει, υλοποιεί και επιβλέπει κατάλληλο πλάνο αντιμετώπισης των κινδύνων (risk treatment plan).",
+      "weight": 5,
+      "source_row": 15,
+      "applicability": "all"
+    },
+    {
+      "control_code": "2.4",
+      "domain_code": "2",
+      "control_text_el": "Τα αποτελέσματα της εκτίμησης κινδύνων (risk assessment) και το πλάνο αντιμετώπισης κινδύνων αξιολογούνται και, κατά περίπτωση, επικαιροποιούνται σε προγραμματισμένα χρονικά διαστήματα (κατ' ελάχιστον σε τριμηνιαία βάση), καθώς και όταν λαμβάνουν χώρα σοβαρά περιστατικά κυβερνοασφάλειας ή σημαντικές αλλαγές στις λειτουργίες της οντότητας ή εφόσον έχει μεταβληθεί το τρέχον διεθνές περιβάλλον κυβερνοαπειλών.",
+      "weight": 4,
+      "source_row": 16,
+      "applicability": "all"
+    },
+    {
+      "control_code": "2.5",
+      "domain_code": "2",
+      "control_text_el": "Οι βασικές οντότητες, επιπλέον, διενεργούν, σε περιοδική βάση και με αναλογικό τρόπο, εμπεριστατωμένες διαδικασίες εκτίμησης κινδύνων (risk assessment), λαμβάνοντας υπόψη πληροφορίες που αφορούν σε κυβερνοαπειλές (cyber threat intelligence) από αξιόπιστες και τεχνικά εξειδικευμένες πηγές, καθώς και τα αποτελέσματα πλήρους αξιολόγησης των ευπαθειών στα συστήματα δικτύου και πληροφοριών τους.",
+      "weight": 4,
+      "source_row": 17,
+      "applicability": "all"
+    },
+    {
+      "control_code": "3.1",
+      "domain_code": "3",
+      "control_text_el": "Η οντότητα έχει εκπονήσει γραπτή γενική πολιτική ασφάλειας πληροφοριών, η οποία εγκρίνεται από το ανώτατο όργανο διοίκησης και καθορίζει την προσέγγιση της οντότητας για τη διαχείριση της ασφάλειας των συστημάτων δικτύου και πληροφοριών της.",
+      "weight": 5,
+      "source_row": 19,
+      "applicability": "all"
+    },
+    {
+      "control_code": "3.2",
+      "domain_code": "3",
+      "control_text_el": "Η οντότητα έχει εκπονήσει γραπτές και εγκεκριμένες θεματικές πολιτικές ασφάλειας που καλύπτουν ειδικές πτυχές κυβερνοασφάλειας αυτής, όσον αφορά ανθρώπινο δυναμικό, διαδικασίες και τεχνολογίες (π.χ. πολιτική ελέγχου πρόσβασης, πολιτική ασφάλειας δικτύων, πολιτική ορθής χρήσης κ.λπ.).",
+      "weight": 5,
+      "source_row": 20,
+      "applicability": "all"
+    },
+    {
+      "control_code": "3.3",
+      "domain_code": "3",
+      "control_text_el": "Η γενική πολιτική ασφάλειας και οι θεματικές πολιτικές αξιολογούνται και, κατά περίπτωση, επικαιροποιούνται τακτικά σε προγραμματισμένα χρονικά διαστήματα, καθώς και όταν λαμβάνουν χώρα σοβαρά περιστατικά κυβερνοασφάλειας ή σημαντικές αλλαγές στις λειτουργίες του οργανισμού.",
+      "weight": 4,
+      "source_row": 21,
+      "applicability": "all"
+    },
+    {
+      "control_code": "4.1",
+      "domain_code": "4",
+      "control_text_el": "Η οντότητα έχει ορίσει αρμοδιότητες και εξουσίες όσον αφορά στην κυβερνοασφάλεια, τις οποίες αναθέτει σε ρόλους, οι οποίοι κατανέμονται σύμφωνα με τις επιχειρηματικές της ανάγκες ή τις αρμοδιότητές της, εφόσον πρόκειται για οντότητα της περ. στ΄ της παρ. 2 του άρθρου 3 του ν. 5160/2024.",
+      "weight": 5,
+      "source_row": 23,
+      "applicability": "all"
+    },
+    {
+      "control_code": "4.2",
+      "domain_code": "4",
+      "control_text_el": "Η οντότητα έχει ορίσει Υπεύθυνο Ασφάλειας Συστημάτων Πληροφορικής και Επικοινωνιών (Υ.Α.Σ.Π.Ε.).",
+      "weight": 5,
+      "source_row": 24,
+      "applicability": "all"
+    },
+    {
+      "control_code": "4.3",
+      "domain_code": "4",
+      "control_text_el": "Ο Υ.Α.Σ.Π.Ε. αναφέρεται απ’ ευθείας στο ανώτατο όργανο διοίκησης της οντότητας για θέματα που σχετίζονται με την κυβερνοασφάλεια.",
+      "weight": 5,
+      "source_row": 25,
+      "applicability": "all"
+    },
+    {
+      "control_code": "4.4",
+      "domain_code": "4",
+      "control_text_el": "Οι ρόλοι, αρμοδιότητες και εξουσίες αξιολογούνται και, κατά περίπτωση, επικαιροποιούνται από το ανώτατο όργανο διοίκησης σε προγραμματισμένα χρονικά διαστήματα, καθώς και όταν λαμβάνουν χώρα σοβαρά περιστατικά κυβερνοασφάλειας ή σημαντικές αλλαγές στις λειτουργίες της οντότητας.",
+      "weight": 4,
+      "source_row": 26,
+      "applicability": "all"
+    },
+    {
+      "control_code": "5.1",
+      "domain_code": "5",
+      "control_text_el": "Η οντότητα υλοποιεί, σε περιοδική βάση, ανεξάρτητους ελέγχους (independent audits) του συνόλου των παραμέτρων του προγράμματος διαχείρισης ασφάλειας πληροφοριών της, συμπεριλαμβανομένων του προσωπικού, των πολιτικών, των διαδικασιών και των τεχνολογιών που χρησιμοποιεί. Οι ως άνω έλεγχοι δύνανται να διενεργούνται από εσωτερικούς ή εξωτερικούς ελεγκτές.",
+      "weight": 5,
+      "source_row": 28,
+      "applicability": "all"
+    },
+    {
+      "control_code": "5.2",
+      "domain_code": "5",
+      "control_text_el": "Η οντότητα διασφαλίζει και εγγυάται την αμεροληψία των προσώπων που διενεργούν τους ανεξάρτητους ελέγχους ασφάλειας πληροφοριών.",
+      "weight": 5,
+      "source_row": 29,
+      "applicability": "all"
+    },
+    {
+      "control_code": "5.3",
+      "domain_code": "5",
+      "control_text_el": "Εφόσον από τα αποτελέσματα του ανεξάρτητου ελέγχου προκύψει ανεπαρκής υλοποίηση των απαραίτητων τεχνικών, οργανωτικών και επιχειρησιακών μέτρων κυβερνοασφάλειας, το ανώτατο όργανο διοίκησης της οντότητας εκκινεί διαδικασίες διορθωτικών ενεργειών.",
+      "weight": 5,
+      "source_row": 30,
+      "applicability": "all"
+    },
+    {
+      "control_code": "5.4",
+      "domain_code": "5",
+      "control_text_el": "Οι ανεξάρτητοι έλεγχοι διενεργούνται σε προγραμματισμένα χρονικά διαστήματα, καθώς και όταν λαμβάνουν χώρα σοβαρά περιστατικά κυβερνοασφάλειας ή σημαντικές αλλαγές στις λειτουργίες της οντότητας ή εφόσον έχει μεταβληθεί το τρέχον διεθνές περιβάλλον κυβερνοαπειλών.",
+      "weight": 5,
+      "source_row": 31,
+      "applicability": "all"
+    },
+    {
+      "control_code": "6.1",
+      "domain_code": "6",
+      "control_text_el": "Η οντότητα υλοποιεί διαδικασίες παρακολούθησης και αξιολόγησης της συμμόρφωσής της με τις κανονιστικές της υποχρεώσεις που σχετίζονται με την κυβερνοασφάλεια. Αναφορά με τα αποτελέσματα της παρακολούθησης της συμμόρφωσης υποβάλλεται περιοδικά στο ανώτατο όργανο διοίκησης. Η παρακολούθηση περιλαμβάνει κατ' ελάχιστον καταγραφή νόμων, κανονισμών & συμβατικών υποχρεώσεων (Legal Index) από όπου απορέουν υποχρεώσεις κυβερνοασφάλειας.",
+      "weight": 5,
+      "source_row": 33,
+      "applicability": "all"
+    },
+    {
+      "control_code": "6.2",
+      "domain_code": "6",
+      "control_text_el": "Σε περίπτωση μη συμμόρφωσης της οντότητας με τις κανονιστικές της υποχρεώσεις, το ανώτατο όργανο διοίκησής της εκκινεί διαδικασίες διορθωτικών ενεργειών.",
+      "weight": 5,
+      "source_row": 34,
+      "applicability": "all"
+    },
+    {
+      "control_code": "6.3",
+      "domain_code": "6",
+      "control_text_el": "Οι διαδικασίες παρακολούθησης και αξιολόγησης της συμμόρφωσης διενεργούνται σε προγραμματισμένα χρονικά διαστήματα, καθώς και όταν λαμβάνουν χώρα μεταβολές στο σχετικό κανονιστικό πλαίσιο ή σημαντικές αλλαγές στις λειτουργίες της οντότητας.",
+      "weight": 4,
+      "source_row": 35,
+      "applicability": "all"
+    },
+    {
+      "control_code": "7.1",
+      "domain_code": "7",
+      "control_text_el": "Η οντότητα υλοποιεί διαδικασίες ελέγχων καταλληλότητας του υποψηφίου προσωπικού.",
+      "weight": 4,
+      "source_row": 37,
+      "applicability": "all"
+    },
+    {
+      "control_code": "7.2",
+      "domain_code": "7",
+      "control_text_el": "Η οντότητα ορίζει και κοινοποιεί στο αρμόδιο προσωπικό τις ευθύνες και τα καθήκοντα συμμόρφωσης με τις πολιτικές και διαδικασίες ασφάλειας, τα οποία περιλαμβάνονται στις υπογεγραμμένες συμβάσεις εργασίας.",
+      "weight": 4,
+      "source_row": 38,
+      "applicability": "all"
+    },
+    {
+      "control_code": "7.3",
+      "domain_code": "7",
+      "control_text_el": "Η οντότητα ορίζει και κοινοποιεί στο αρμόδιο προσωπικό τις ευθύνες και τα καθήκοντα που παραμένουν σε ισχύ μετά τη λήξη της σχέσης εργασίας ή τυχόν αλλαγής της κατάστασης απασχόλησης, τα οποία περιλαμβάνονται στις υπογεγραμμένες συμβάσεις εργασίας.",
+      "weight": 4,
+      "source_row": 39,
+      "applicability": "all"
+    },
+    {
+      "control_code": "7.4",
+      "domain_code": "7",
+      "control_text_el": "Η οντότητα ορίζει και υλοποιεί διαδικασίες πειθαρχικού ελέγχου για το προσωπικό που έχει διαπράξει παραβίαση των οριζόμενων στη γενική πολιτική και στις θεματικές πολιτικές ασφάλειας της οντότητας.",
+      "weight": 3,
+      "source_row": 40,
+      "applicability": "all"
+    },
+    {
+      "control_code": "7.5",
+      "domain_code": "7",
+      "control_text_el": "Οι βασικές οντότητες, επιπλέον, εφαρμόζουν διαδικασίες ελέγχων επαλήθευσης του ιστορικού του υποψηφίου προσωπικού (background checks), καθώς και, κατά περίπτωση, ζητήματα αμεροληψίας και ακεραιότητας.",
+      "weight": 4,
+      "source_row": 41,
+      "applicability": "all"
+    },
+    {
+      "control_code": "8.1",
+      "domain_code": "8",
+      "control_text_el": "Η οντότητα τηρεί ακριβή και ενημερωμένο κατάλογο με τα αγαθά πληροφορικής (υλικό, λογισμικό, συστήματα, κατηγορίες δεδομένων, υπηρεσίες κ.α.) που φιλοξενούνται στις εγκαταστάσεις της και σε περιβάλλοντα νεφοϋπολογιστικής (cloud). Στον εν λόγω κατάλογο περιλαμβάνονται και τα αγαθά επιχειρησιακής τεχνολογίας (operational technology), εφόσον υπάρχουν.",
+      "weight": 5,
+      "source_row": 43,
+      "applicability": "all"
+    },
+    {
+      "control_code": "8.2",
+      "domain_code": "8",
+      "control_text_el": "Η οντότητα έχει ορίσει, για κάθε αγαθό, έναν ιδιοκτήτη (business owner), υπεύθυνο για τη συνολική διαχείριση και συντήρησή του.",
+      "weight": 5,
+      "source_row": 44,
+      "applicability": "all"
+    },
+    {
+      "control_code": "8.3",
+      "domain_code": "8",
+      "control_text_el": "Η οντότητα ταξινομεί τα δεδομένα και αγαθά που διαχειρίζεται σε διακριτά επίπεδα, με βάση τις απαιτήσεις εμπιστευτικότητας, ακεραιότητας και διαθεσιμότητάς τους. Η αντιστοίχιση κάθε αγαθού και συνόλου δεδομένων με ένα επίπεδο ταξινόμησης γίνεται ανάλογα με την ευαισθησία, κρισιμότητα και επιχειρηματική τους αξία.",
+      "weight": 4,
+      "source_row": 45,
+      "applicability": "all"
+    },
+    {
+      "control_code": "8.4",
+      "domain_code": "8",
+      "control_text_el": "Η οντότητα έχει εκπονήσει γραπτή πολιτική και οδηγίες για την ορθή χρήση των αγαθών και των δεδομένων καθ’ όλη τη διάρκεια του κύκλου ζωής τους (προμήθεια, χρήση, αποθήκευση, μεταφορά και ασφαλή απομάκρυνση / διαγραφή).",
+      "weight": 5,
+      "source_row": 46,
+      "applicability": "all"
+    },
+    {
+      "control_code": "8.5",
+      "domain_code": "8",
+      "control_text_el": "Η οντότητα έχει εκπονήσει γραπτή πολιτική για την ασφαλή διαχείριση των αφαιρούμενων μέσων αποθήκευσης, σύμφωνα με το σχήμα ταξινόμησης (classification scheme, π.χ., Δημόσια, Εσωτερικά, Εμπιστευτικά) των αγαθών και των δεδομένων.",
+      "weight": 5,
+      "source_row": 47,
+      "applicability": "all"
+    },
+    {
+      "control_code": "8.6",
+      "domain_code": "8",
+      "control_text_el": "Η οντότητα εφαρμόζει ετικετοποίηση (labeling) όλων των αγαθών (υλικού και πληροφοριών), σύμφωνα με το σχήμα ταξινόμησης (classification scheme, π.χ., Δημόσια, Εσωτερικά, Εμπιστευτικά) των αγαθών και των δεδομένων.",
+      "weight": 4,
+      "source_row": 48,
+      "applicability": "all"
+    },
+    {
+      "control_code": "8.7",
+      "domain_code": "8",
+      "control_text_el": "Η οντότητα διασφαλίζει τη συνεχή συντήρηση και τεχνική υποστήριξη του εξοπλισμού της, εφαρμόζοντας προληπτικούς και διορθωτικούς ελέγχους, τακτικές αναβαθμίσεις λογισμικού και υλικού, καθώς και μηχανισμούς άμεσης αποκατάστασης σε περίπτωση βλαβών, σύμφωνα με τις απαιτήσεις επιπέδου υπηρεσιών (SLA).",
+      "weight": 4,
+      "source_row": 49,
+      "applicability": "all"
+    },
+    {
+      "control_code": "8.8",
+      "domain_code": "8",
+      "control_text_el": "Η οντότητα υποστηρίζει την παρακολούθηση της διαθεσιμότητας και της χωρητικότητας των κρίσιμων πληροφοριακών συστημάτων και υποδομών της, μέσω κατάλληλων μηχανισμών εποπτείας (monitoring), με στόχο την έγκαιρη ανίχνευση κινδύνων υπερφόρτωσης, αστοχίας ή διακοπής υπηρεσιών, και την προληπτική λήψη μέτρων για τη διατήρηση της επιχειρησιακής συνέχειας και της ποιότητας υπηρεσιών.",
+      "weight": 3,
+      "source_row": 50,
+      "applicability": "all"
+    },
+    {
+      "control_code": "8.9",
+      "domain_code": "8",
+      "control_text_el": "Η οντότητα υποστηρίζει διαδικασίες εντοπισμού, αξιολόγησης και αντικατάστασης παρωχημένου λογισμικού (outdated software), με στόχο τη μείωση των κινδύνων ασφαλείας που προκύπτουν από γνωστές ευπάθειες και τη διατήρηση της συμμόρφωσης με πολιτικές ασφάλειας και κανονιστικά πρότυπα. Οι διαδικασίες αυτές περιλαμβάνουν τακτική χαρτογράφηση του λογισμικού, αξιολόγηση του επιπέδου υποστήριξης από τους προμηθευτές και υλοποίηση κατάλληλων ενεργειών αναβάθμισης ή αντικατάστασης.",
+      "weight": 5,
+      "source_row": 51,
+      "applicability": "all"
+    },
+    {
+      "control_code": "8.10",
+      "domain_code": "8",
+      "control_text_el": "Η οντότητα έχει εκπονήσει γραπτή πολιτική για την ασφαλή διαχείριση των φορητών συσκευών (π.χ., laptops, smartphones, tablets), η οποία περιλαμβάνει κανόνες για τη χρήση προσωπικών συσκευών (Bring Your Own Device - BYOD). Επιπλέον, η οντότητα εφαρμόζει τεχνολογικά μέσα διαχείρισης φορητών συσκευών, όπως Mobile Device Management (MDM) ή Enterprise Mobility Management (EMM), για την επιβολή πολιτικών ασφαλείας, την παρακολούθηση και την προστασία των εταιρικών δεδομένων στις συσκευές αυτές.",
+      "weight": 4,
+      "source_row": 52,
+      "applicability": "all"
+    },
+    {
+      "control_code": "9.1",
+      "domain_code": "9",
+      "control_text_el": "Η οντότητα έχει εκπονήσει πολιτική και διαδικασίες που αφορούν στις σχέσεις της με προμηθευτές και παρόχους υπηρεσιών Τ.Π.Ε., με σκοπό τη διαχείριση των κινδύνων που σχετίζονται με τη χρήση από την οντότητα προϊόντων και υπηρεσιών τους.",
+      "weight": 5,
+      "source_row": 54,
+      "applicability": "all"
+    },
+    {
+      "control_code": "9.2",
+      "domain_code": "9",
+      "control_text_el": "Η οντότητα καταρτίζει και τηρεί ενημερωμένο κατάλογο με τους άμεσους προμηθευτές και παρόχους υπηρεσιών Τ.Π.Ε., (ενδεικτικά, παραγωγοί / κατασκευαστές προϊόντων υλικού και λογισμικού, πάροχοι υπηρεσιών νεφοϋπολογιστικής, πάροχοι διαχειριζόμενων υπηρεσιών, πάροχοι διαχειριζόμενων υπηρεσιών ασφάλειας), ο οποίος περιλαμβάνει κατ’ ελάχιστον σημεία επαφής, καθώς και τα προϊόντα και υπηρεσίες Τ.Π.Ε. που κάθε προμηθευτής παρέχει. Ο εν λόγω κατάλογος περιλαμβάνει και την ταξινόμηση των προμηθευτών και παρόχων υπηρεσιών Τ.Π.Ε. σε επίπεδα κρισιμότητας.",
+      "weight": 5,
+      "source_row": 55,
+      "applicability": "all"
+    },
+    {
+      "control_code": "9.3",
+      "domain_code": "9",
+      "control_text_el": "Η οντότητα υλοποιεί διαδικασίες για τη διαχείριση των κινδύνων που σχετίζονται με την απόκτηση εξοπλισμού και την παροχή υπηρεσιών Τ.Π.Ε. από άμεσους προμηθευτές και παρόχους υπηρεσιών, αντίστοιχα, καθ’ όλη τη διάρκεια του κύκλου ζωής τους.",
+      "weight": 5,
+      "source_row": 56,
+      "applicability": "all"
+    },
+    {
+      "control_code": "9.4",
+      "domain_code": "9",
+      "control_text_el": "Η οντότητα υλοποιεί διαδικασίες για την αρχική και περιοδική αξιολόγηση των προμηθευτών και παρόχους υπηρεσιών Τ.Π.Ε. (προτείνεται σε ετήσια βάση), με βάση τα τεχνικά και οργανωτικά μέτρα ασφάλειας που υλοποιούν οι προμηθευτές και πάροχοι υπηρεσιών Τ.Π.Ε. καθ’ όλη τη διάρκεια του κύκλου ζωής της συνεργασίας.",
+      "weight": 4,
+      "source_row": 57,
+      "applicability": "all"
+    },
+    {
+      "control_code": "9.5",
+      "domain_code": "9",
+      "control_text_el": "Η οντότητα υλοποιεί διαδικασίες για τη διαχείριση των κινδύνων που σχετίζονται με τη χρήση από την οντότητα πόρων νεφοϋπολογιστικής από παρόχους υπηρεσιών νεφοϋπολογιστικής.",
+      "weight": 5,
+      "source_row": 58,
+      "applicability": "all"
+    },
+    {
+      "control_code": "9.6",
+      "domain_code": "9",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι στις συμβάσεις προμηθειών και παροχής υπηρεσιών Τ.Π.Ε. περιλαμβάνονται συγκεκριμένες απαιτήσεις κυβερνοασφάλειας (τεχνικά και οργανωτικά μέτρα), κατά περίπτωση.",
+      "weight": 5,
+      "source_row": 59,
+      "applicability": "all"
+    },
+    {
+      "control_code": "9.7",
+      "domain_code": "9",
+      "control_text_el": "Η οντότητα αξιολογεί και επικαιροποιεί σε περιοδική βάση το σύνολο των πολιτικών και διαδικασιών που αφορούν στις σχέσεις της με προμηθευτές και παρόχους υπηρεσιών Τ.Π.Ε., λαμβάνοντας υπόψη αλλαγές στις πρακτικές των προμηθευτών ή μετά από περιστατικό κυβερνοασφάλειας που σχετίζεται με παροχή προϊόντων και υπηρεσιών Τ.Π.Ε..",
+      "weight": 4,
+      "source_row": 60,
+      "applicability": "all"
+    },
+    {
+      "control_code": "9.8",
+      "domain_code": "9",
+      "control_text_el": "Οι βασικές οντότητες, επιπλέον, καθορίζουν και επιβάλλουν ενισχυμένες απαιτήσεις κυβερνοασφάλειας για τους κρίσιμους προμηθευτές και παρόχους υπηρεσιών Τ.Π.Ε.. Ως κρίσιμοι προμηθευτές και πάροχοι υπηρεσιών Τ.Π.Ε. νοούνται εκείνοι των οποίων συγκεκριμένα προϊόντα, συστατικά, τεχνολογίες και υπηρεσίες θεωρούνται κρίσιμα λόγω της απαραίτητης φύσης τους για την υποστήριξη της παροχής της κύριας δραστηριότητας της οντότητας και των δυνητικών επιπτώσεων στην εθνική ασφάλεια, στη δημόσια ασφάλεια, στη δημόσια υγεία και στην οικονομική σταθερότητα.",
+      "weight": 5,
+      "source_row": 61,
+      "applicability": "all"
+    },
+    {
+      "control_code": "9.9",
+      "domain_code": "9",
+      "control_text_el": "Οι βασικές οντότητες επεκτείνουν, εφόσον απαιτείται, τις διαδικασίες διαχείρισης κινδύνων στο σύνολο της εφοδιαστικής τους αλυσίδας, καθορίζοντας απαιτήσεις κυβερνοασφάλειας και σε υπεργολάβους των αναδόχων προμηθευτών και παρόχων υπηρεσιών Τ.Π.Ε..",
+      "weight": 4,
+      "source_row": 62,
+      "applicability": "all"
+    },
+    {
+      "control_code": "10.1",
+      "domain_code": "10",
+      "control_text_el": "Η οντότητα έχει εκπονήσει πολιτική και διαδικασίες που αφορούν στο λογικό έλεγχο πρόσβασης (logical access control) στα συστήματα δικτύου και πληροφοριών της, με βάση τις επιχειρηματικές της ανάγκες ή τις αρμοδιότητές της, εφόσον πρόκειται για οντότητα της περ. στ΄ της παρ. 2 του άρθρου 3 του ν. 5160/2024, καθώς και τις απαιτήσεις ασφάλειας. Οι ως άνω πολιτικές και διαδικασίες αφορούν στο προσωπικό της οντότητας και σε προσωπικό άλλων οντοτήτων, όπως είναι προμηθευτές και πάροχοι υπηρεσιών Τ.Π.Ε..",
+      "weight": 5,
+      "source_row": 64,
+      "applicability": "all"
+    },
+    {
+      "control_code": "10.2",
+      "domain_code": "10",
+      "control_text_el": "Η οντότητα χορηγεί μοναδική ταυτότητα (identity) σε κάθε χρήστη και σύστημα που αποκτά πρόσβαση στα συστήματα δικτύου και πληροφοριών της, με σκοπό τη διασφάλιση λογοδοσίας για ενέργειες που εκτελούνται με τη συγκεκριμένη ταυτότητα.",
+      "weight": 5,
+      "source_row": 65,
+      "applicability": "all"
+    },
+    {
+      "control_code": "10.3",
+      "domain_code": "10",
+      "control_text_el": "Η οντότητα χορηγεί και ανακαλεί δικαιώματα πρόσβασης στα συστήματα δικτύου και πληροφοριών της με βάση τις αρχές των ελάχιστων προνομίων (least privilege), της ανάγκης γνώσης (need to know) και του διαχωρισμού καθηκόντων (separation of duties).",
+      "weight": 5,
+      "source_row": 66,
+      "applicability": "all"
+    },
+    {
+      "control_code": "10.4",
+      "domain_code": "10",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι η χορήγηση «προνομιούχων» (privileged) λογαριασμών και δικαιωμάτων διαχείρισης περιορίζονται στον απόλυτα απαραίτητο βαθμό, με βάση την κρισιμότητα των επιχειρηματικών λειτουργιών της ή των αρμοδιοτήτων της, κατά περίπτωση, καθώς και το σχήμα ταξινόμησης των αγαθών και των δεδομένων.",
+      "weight": 5,
+      "source_row": 67,
+      "applicability": "all"
+    },
+    {
+      "control_code": "10.5",
+      "domain_code": "10",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι στις περιπτώσεις μεταβολής ή διακοπής της απασχόλησης του προσωπικού, τα δικαιώματα πρόσβασης τροποποιούνται ανάλογα και εγκαίρως ανάλογα με την κρισιμότητα της πρόσβασης.",
+      "weight": 5,
+      "source_row": 68,
+      "applicability": "all"
+    },
+    {
+      "control_code": "10.6",
+      "domain_code": "10",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι αξιολογεί και επικαιροποιεί περιοδικά (προτείνεται σε ετήσια βάση) τα δικαιώματα πρόσβασης στα συστήματα δικτύου και πληροφοριών με βάση τις επιχειρηματικές της ανάγκες.",
+      "weight": 4,
+      "source_row": 69,
+      "applicability": "all"
+    },
+    {
+      "control_code": "10.7",
+      "domain_code": "10",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι οι τοπικοί διαχειριστικοί λογαριασμοί χρηστών (local administrator rights) στα τερματικά τους (PCs, laptops) είναι απενεργοποιημένοι και ενεργοποιούνται μόνο σε περιπτώσεις που απαιτείται λόγω επιχειρησιακής ανάγκης.",
+      "weight": 4,
+      "source_row": 70,
+      "applicability": "all"
+    },
+    {
+      "control_code": "10.8",
+      "domain_code": "10",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι εφαρμόζονται ισχυρές μέθοδοι και τεχνολογίες ασφαλούς αυθεντικοποίησης, ανάλογες με την ταξινόμηση της κρισιμότητας των αγαθών και των δεδομένων. Οι μέθοδοι αυθεντικοποίησης μπορεί να περιλαμβάνουν ισχυρά συνθηματικά, ψηφιακά πιστοποιητικά, έξυπνες κάρτες, συσκευές ή βιομετρικά μέσα.",
+      "weight": 5,
+      "source_row": 71,
+      "applicability": "all"
+    },
+    {
+      "control_code": "10.9",
+      "domain_code": "10",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι εφαρμόζονται μέθοδοι και τεχνολογίες πολυπαραγοντικής αυθεντικοποίησης (multi-factor authentication) για τις υπηρεσίες VPN και νέφους.",
+      "weight": 5,
+      "source_row": 72,
+      "applicability": "all"
+    },
+    {
+      "control_code": "10.10",
+      "domain_code": "10",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι εφαρμόζονται μέθοδοι και τεχνολογίες πολυπαραγοντικής αυθεντικοποίησης (multi-factor authentication) με ιδιαίτερη έμφαση στους χρήστες με υψηλά προνόμια (privileged users), και ειδικά για την πρόσβαση σε κρίσιμα εσωτερικά δίκτυα, διαχειριστικά συστήματα και ευαίσθητα δεδομένα, σύμφωνα με την ταξινόμηση της κρισιμότητας των πληροφοριακών αγαθών.",
+      "weight": 3,
+      "source_row": 73,
+      "applicability": "all"
+    },
+    {
+      "control_code": "10.11",
+      "domain_code": "10",
+      "control_text_el": "Η οντότητα αξιολογεί και επικαιροποιεί περιοδικά (προτείνεται σε ετήσια βάση) το σύνολο των πολιτικών και διαδικασιών που αφορούν στον έλεγχο πρόσβασης, ιδίως όταν λαμβάνουν χώρα σημαντικές αλλαγές στις λειτουργίες της οντότητας ή σοβαρά περιστατικά κυβερνοασφάλειας.",
+      "weight": 4,
+      "source_row": 74,
+      "applicability": "all"
+    },
+    {
+      "control_code": "11.1",
+      "domain_code": "11",
+      "control_text_el": "Η οντότητα αναπτύσσει διαδικασίες και εργαλεία για την επιβολή ρυθμίσεων και παραμετροποιήσεων του υλικού, του λογισμικού, των υπηρεσιών και του δικτύου της, συμπεριλαμβανομένων των ρυθμίσεων και παραμετροποιήσεων ασφάλειας.",
+      "weight": 4,
+      "source_row": 76,
+      "applicability": "all"
+    },
+    {
+      "control_code": "11.2",
+      "domain_code": "11",
+      "control_text_el": "Η οντότητα υλοποιεί διαδικασίες ασφαλούς παραμετροποίησης (secure configuration), κατά περίπτωση, στα πληροφοριακά της συστήματα, εφαρμόζοντας βέλτιστες διεθνείς πρακτικές ή προκαθορισμένα πρότυπα κατασκευαστών ή ανεξάρτητων ερευνητικών οργανισμών.",
+      "weight": 4,
+      "source_row": 77,
+      "applicability": "all"
+    },
+    {
+      "control_code": "11.3",
+      "domain_code": "11",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι τα προεπιλεγμένα συνθηματικά (default passwords) τροποποιούνται κατά την εγκατάσταση κάθε νέου προϊόντος, συστήματος ή εφαρμογής.",
+      "weight": 5,
+      "source_row": 78,
+      "applicability": "all"
+    },
+    {
+      "control_code": "11.4",
+      "domain_code": "11",
+      "control_text_el": "Οι διαδικασίες ασφαλούς παραμετροποίησης αξιολογούνται και επικαιροποιούνται περιοδικά (προτείνεται σε ετήσια βάση), όταν νέες απειλές και ευπάθειες γίνονται γνωστές ή όταν εισάγονται νέες εκδόσεις υλικού ή λογισμικού.",
+      "weight": 3,
+      "source_row": 79,
+      "applicability": "all"
+    },
+    {
+      "control_code": "12.1",
+      "domain_code": "12",
+      "control_text_el": "Η οντότητα ορίζει τις απαιτήσεις ασφάλειας των εφαρμογών που αποκτά ή αναπτύσσει, ήδη από το στάδιο του σχεδιασμού και των προδιαγραφών, με βάση την κρισιμότητα των εφαρμογών και τους κινδύνους που σχετίζονται με τη λειτουργία τους.",
+      "weight": 5,
+      "source_row": 81,
+      "applicability": "software_development"
+    },
+    {
+      "control_code": "12.2",
+      "domain_code": "12",
+      "control_text_el": "Η οντότητα εφαρμόζει μέτρα ασφαλείας στα αποθετήρια πηγαίου κώδικα (π.χ. GitHub, GitLab, Bitbucket), όπως περιορισμένη πρόσβαση με βάση ρόλους, αυθεντικοποίηση πολλαπλών παραγόντων (MFA) και καταγραφή δραστηριότητας.",
+      "weight": 4,
+      "source_row": 82,
+      "applicability": "software_development"
+    },
+    {
+      "control_code": "12.3",
+      "domain_code": "12",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι υλοποιούνται αρχές συγγραφής ασφαλούς κώδικα και ασφαλούς αρχιτεκτονικής για τις εφαρμογές που αποκτά ή αναπτύσσει. Η ανάπτυξη ακολουθεί πρότυπα ασφαλούς κώδικα (π.χ. OWASP Top 10) για την αποφυγή κοινών αδυναμιών ασφαλείας. Παραδείγματα αποτελούν οι αρχές της «ασφάλειας από το σχεδιασμό» (“security by design”), της «ασφάλειας εξ ορισμού» (“security by default”), των «ελάχιστων προνομίων» (“least privilege”), καθώς και της «μηδενικής εμπιστοσύνης» (“zero-trust”).",
+      "weight": 4,
+      "source_row": 83,
+      "applicability": "software_development"
+    },
+    {
+      "control_code": "12.4",
+      "domain_code": "12",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι τα περιβάλλοντα ανάπτυξης, δοκιμών και παραγωγής των εφαρμογών που αποκτά ή αναπτύσσει είναι διαχωρισμένα μεταξύ τους και προστατευμένα με κατάλληλα μέτρα ασφάλειας (ενδεικτικά, διαχωρισμός δικτύων, ασφαλής διαμόρφωση συστημάτων, έλεγχος πρόσβασης).",
+      "weight": 5,
+      "source_row": 84,
+      "applicability": "software_development"
+    },
+    {
+      "control_code": "12.5",
+      "domain_code": "12",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι υλοποιούνται διαδικασίες διενέργειας δοκιμών και τεχνικών ελέγχων ασφάλειας σε διάφορα στάδια ανάπτυξης των εφαρμογών που αποκτά ή αναπτύσσει, και, σε κάθε περίπτωση, προ της θέσης τους σε παραγωγική λειτουργία. Διενεργούνται δυναμικές (DAST) και στατικές (SAST) δοκιμές & αξιολόγηση κώδικα για την ανίχνευση ευπαθειών, καθώς και penetration testing κατά την ανάπτυξη και πριν από τη διάθεση της εφαρμογής. Ο κώδικας ανασκοπείται από άλλους προγραμματιστές για την ανίχνευση ευπαθειών και ανασφαλών πρακτικών.",
+      "weight": 5,
+      "source_row": 85,
+      "applicability": "software_development"
+    },
+    {
+      "control_code": "13.1",
+      "domain_code": "13",
+      "control_text_el": "Η οντότητα εφαρμόζει διαδικασίες για τη διαχείριση των αλλαγών στα συστήματα δικτύου και πληροφοριών της, συμπεριλαμβανομένων των θεμάτων επισκευών και συντήρησης.",
+      "weight": 5,
+      "source_row": 87,
+      "applicability": "all"
+    },
+    {
+      "control_code": "13.2",
+      "domain_code": "13",
+      "control_text_el": "Κάθε αλλαγή υποβάλλεται σε εκτίμηση κινδύνων και πιθανών επιπτώσεων στην ασφάλεια. Οι αλλαγές εγκρίνονται από αρμόδιες ομάδες (π.χ. change advisory board – CAB).",
+      "weight": 4,
+      "source_row": 88,
+      "applicability": "all"
+    },
+    {
+      "control_code": "13.3",
+      "domain_code": "13",
+      "control_text_el": "Πριν από την εφαρμογή οποιασδήποτε αλλαγής στο παραγωγικό περιβάλλον, διενεργούνται δοκιμές αποδοχής από τον τελικό χρήστη (User Acceptance Tests - UATs), δοκιμές σε επίπεδο συστήματος για την ασφαλή παραμετροποίηση αυτού (System Acceptance Tests - SATs), δοκιμές ασφάλειας (Security Testing - ST), περιλαμβανομένων ελέγχων ασφάλειας (Vulnerability Assessment/Penetration Testing), σε διακριτό και απομονωμένο περιβάλλον δοκιμών (test/staging environment). Για κάθε αλλαγή, προβλέπεται τεκμηριωμένο χρονοδιάγραμμα υλοποίησης, καθώς και σχέδιο επαναφοράς (roll-back plan), το οποίο μπορεί να ενεργοποιηθεί άμεσα σε περίπτωση αστοχίας ή αρνητικών επιπτώσεων κατά την υλοποίηση.",
+      "weight": 4,
+      "source_row": 89,
+      "applicability": "all"
+    },
+    {
+      "control_code": "13.4",
+      "domain_code": "13",
+      "control_text_el": "Οι διαδικασίες διαχείρισης αλλαγών αξιολογούνται και επικαιροποιούνται σε περιοδική βάση (προτείνεται ετησίως), καθώς και όταν λαμβάνουν χώρα σοβαρά περιστατικά κυβερνοασφάλειας ή σημαντικές αλλαγές στις λειτουργίες της οντότητας.",
+      "weight": 4,
+      "source_row": 90,
+      "applicability": "all"
+    },
+    {
+      "control_code": "14.1",
+      "domain_code": "14",
+      "control_text_el": "Η οντότητα έχει θεσπίσει διαδικασίες και ρόλους για την ανίχνευση, αξιολόγηση, διαχείριση και γνωστοποίηση των τεχνικών ευπαθειών ασφάλειας στις υποδομές πληροφορικής, συστήματα δικτύου, πληροφορίες και τις εφαρμογές της.",
+      "weight": 5,
+      "source_row": 92,
+      "applicability": "all"
+    },
+    {
+      "control_code": "14.2",
+      "domain_code": "14",
+      "control_text_el": "Η οντότητα λαμβάνει και επεξεργάζεται, σε τακτική βάση, πληροφορίες που αφορούν σε τεχνικές ευπάθειες τεχνολογιών πληροφορικής και επικοινωνιών μέσω κατάλληλων πηγών, όπως είναι αρμόδιες αρχές, ερευνητικοί οργανισμοί, προμηθευτές και πάροχοι υπηρεσιών, καθώς και αρμόδιες ομάδες απόκρισης σε περιστατικά κυβερνοασφάλειας (CSIRTs).",
+      "weight": 3,
+      "source_row": 93,
+      "applicability": "all"
+    },
+    {
+      "control_code": "14.3",
+      "domain_code": "14",
+      "control_text_el": "Η οντότητα εγκαθιστά τις ενημερώσεις ασφάλειας (security patches) στα συστήματα δικτύου και πληροφοριών της εντός εύλογου χρονικού διαστήματος αφότου αυτές καταστούν διαθέσιμες, ιδίως όσον αφορά σε κρίσιμα συστήματα με δημόσια  διεύθυνση στο διαδίκτυο.",
+      "weight": 5,
+      "source_row": 94,
+      "applicability": "all"
+    },
+    {
+      "control_code": "14.4",
+      "domain_code": "14",
+      "control_text_el": "Στις περιπτώσεις που η οντότητα δεν εγκαθιστά τις ενημερώσεις ασφάλειας, εφαρμόζει κατάλληλα αντισταθμιστικά μέτρα προστασίας και τηρεί πλήρη τεκμηρίωση για κάθε τέτοια απόφαση.",
+      "weight": 5,
+      "source_row": 95,
+      "applicability": "all"
+    },
+    {
+      "control_code": "14.5",
+      "domain_code": "14",
+      "control_text_el": "Η οντότητα διενεργεί δοκιμές των ενημερώσεων ασφάλειας σε ελεγχόμενο περιβάλλον, προτού αυτές εγκατασταθούν σε συστήματα που βρίσκονται σε παραγωγική λειτουργία, εφόσον απαιτείται με βάση το σχήμα ταξινόμησης των αγαθών και των δεδομένων.",
+      "weight": 4,
+      "source_row": 96,
+      "applicability": "all"
+    },
+    {
+      "control_code": "14.6",
+      "domain_code": "14",
+      "control_text_el": "Η οντότητα διενεργεί σε περιοδική βάση (προτείνεται ετησίως) σαρώσεις ευπαθειών (vulnerability scanning) στα συστήματα δικτύου και πληροφοριών της μέσω αυτοματοποιημένων εργαλείων, τα αποτελέσματα των οποίων καταγράφονται σε αναλυτική αναφορά.",
+      "weight": 5,
+      "source_row": 97,
+      "applicability": "all"
+    },
+    {
+      "control_code": "14.7",
+      "domain_code": "14",
+      "control_text_el": "Η οντότητα αποκαθιστά τις ευπάθειες που έχουν ανιχνευθεί στα συστήματα δικτύου και πληροφοριών της εντός εύλογου χρονικού διαστήματος, με βάση συγκεκριμένο πλάνο προτεραιοποίησης ενεργειών με προτάσεις αποκατάστασης (remediation actions) των αποτελεσμάτων.",
+      "weight": 5,
+      "source_row": 98,
+      "applicability": "all"
+    },
+    {
+      "control_code": "14.8",
+      "domain_code": "14",
+      "control_text_el": "Η οντότητα τηρεί πλήρη τεκμηρίωση για τους λόγους που συγκεκριμένες εντοπισμένες ευπάθειες δεν απαιτούν αποκατάσταση.",
+      "weight": 4,
+      "source_row": 99,
+      "applicability": "all"
+    },
+    {
+      "control_code": "14.9",
+      "domain_code": "14",
+      "control_text_el": "Η οντότητα ορίζει και υλοποιεί διαδικασία για τη γνωστοποίηση μη δημόσια γνωστών ευπαθειών (zero-day vulnerabilities) που αφορούν στα συστήματα δικτύου και πληροφοριών της προς το αρμόδιο CSIRT (Computer Security Incident Response Team), προς το σκοπό της συντονισμένης γνωστοποίησης ευπαθειών σύμφωνα με το άρθρο 12 του ν. 5160/2024.",
+      "weight": 3,
+      "source_row": 100,
+      "applicability": "all"
+    },
+    {
+      "control_code": "15.1",
+      "domain_code": "15",
+      "control_text_el": "Η οντότητα εκπονεί πολιτική και διαδικασίες που αφορούν στη διενέργεια ελέγχων κυβερνοασφάλειας στα συστήματα δικτύου και πληροφοριών της, για το σκοπό της αξιολόγησης της αποτελεσματικότητας των μέτρων διαχείρισης κινδύνων κυβερνοασφάλειας που έχουν υλοποιηθεί σε αυτά. Οι εν λόγω διαδικασίες περιλαμβάνουν το πεδίο εφαρμογής, τη συχνότητα και το είδος των ελέγχων ασφάλειας.",
+      "weight": 5,
+      "source_row": 102,
+      "applicability": "all"
+    },
+    {
+      "control_code": "15.2",
+      "domain_code": "15",
+      "control_text_el": "Η οντότητα διενεργεί σε περιοδική βάση, τουλάχιστον μία φορά ετησίως ή κατόπιν σοβαρού περιστατικού κυβερνοασφάλειας, εξωτερικούς ελέγχους παρείσδυσης (external penetration tests) στα συστήματα δικτύου και πληροφοριών της.",
+      "weight": 5,
+      "source_row": 103,
+      "applicability": "all"
+    },
+    {
+      "control_code": "15.3",
+      "domain_code": "15",
+      "control_text_el": "Η οντότητα υλοποιεί διαδικασίες αποκατάστασης των ελλείψεων που διαπιστώνονται στους εξωτερικούς ελέγχους παρείσδυσης, καθώς και διαδικασίες επικύρωσης των διορθωτικών μέτρων, με βάση συγκεκριμένο πλάνο προτεραιοποίησης, λαμβάνοντας υπόψη την κρισιμότητα των ευρημάτων.",
+      "weight": 5,
+      "source_row": 104,
+      "applicability": "all"
+    },
+    {
+      "control_code": "15.4",
+      "domain_code": "15",
+      "control_text_el": "Η οντότητα διενεργεί σε ετήσια βάση ή κατόπιν σοβαρού περιστατικού κυβερνοασφάλειας, αυτοαξιολόγηση της ασφάλειας των συστημάτων δικτύου και πληροφοριών της, με χρήση κατάλληλου Οδηγού που εκδίδει και αναθεωρεί η Εθνική Αρχή Κυβερνοασφάλειας.",
+      "weight": 5,
+      "source_row": 105,
+      "applicability": "all"
+    },
+    {
+      "control_code": "15.5",
+      "domain_code": "15",
+      "control_text_el": "Οι βασικές οντότητες, επιπλέον, διενεργούν σε περιοδική βάση, τουλάχιστον μία φορά ετησίως ή κατόπιν σοβαρού περιστατικού κυβερνοασφάλειας, εσωτερικούς ελέγχους παρείσδυσης (internal penetration tests) στα συστήματα δικτύου και πληροφοριών της, με βάση το σχήμα ταξινόμησης των αγαθών και των δεδομένων.",
+      "weight": 5,
+      "source_row": 106,
+      "applicability": "all"
+    },
+    {
+      "control_code": "15.6",
+      "domain_code": "15",
+      "control_text_el": "Οι βασικές οντότητες, επιπλέον, υλοποιούν διαδικασίες αποκατάστασης των ελλείψεων που διαπιστώνονται στους εσωτερικούς ελέγχους παρείσδυσης, καθώς και διαδικασίες επικύρωσης των διορθωτικών μέτρων, με βάση σαφές πλάνο προτεραιοποίησης, λαμβάνοντας υπόψη την κρισιμότητα των ευρημάτων.",
+      "weight": 5,
+      "source_row": 107,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.1.1",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα έχει εκπονήσει γραπτή πολιτική και διαδικασίες που αφορούν στην προστασία των δικτύων, δικτυακής κίνησης και δικτυακών συσκευών της από παραβίαση.",
+      "weight": 5,
+      "source_row": 110,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.1.2",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα υλοποιεί αρχιτεκτονική μηδενικής εμπιστοσύνης (Zero Trust Architecture – ZTA) στις υποδομές πληροφορικής και υπηρεσίες νέφους, υιοθετώντας την αρχή \"ποτέ μην εμπιστεύεσαι, πάντα να επαληθεύεις\". Όλη η πρόσβαση σε δεδομένα, εφαρμογές και υπηρεσίες ελέγχεται αυστηρά, βασιζόμενη στην ταυτοποίηση χρηστών και συσκευών, στην αξιολόγηση του κινδύνου και στην εφαρμογή πολιτικών ελάχιστου δικαιώματος (least privilege και συνεχούς παρακολούθησης (continuous authentication and authorization).",
+      "weight": 3,
+      "source_row": 111,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.1.3",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα εφαρμόζει τείχη προστασίας νέας γενιάς (Next Generation firewalls) ή συσκευές ενοποιημένης διαχείρισης απειλών (UTMs), οι οποίοι φιλτράρουν και περιορίζουν τη δικτυακή κίνηση, μέσω κατάλληλων κανόνων για εισερχόμενες και εξερχόμενες συνδέσεις, με σκοπό την προστασία του δικτύου από μη εξουσιοδοτημένη πρόσβαση.",
+      "weight": 5,
+      "source_row": 112,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.1.4",
+      "domain_code": "16",
+      "control_text_el": "Διενεργείται τακτική αναθεώρηση και επικαιροποίηση των κανόνων φιλτραρίσματος (firewall rules review), ώστε να διασφαλίζεται η συμμόρφωση με τις τρέχουσες επιχειρησιακές ανάγκες και τις απαιτήσεις ασφάλειας.",
+      "weight": 3,
+      "source_row": 113,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.1.5",
+      "domain_code": "16",
+      "control_text_el": "Διενεργείται τακτική αναθεώρηση και επικαιροποίηση των κανόνων φιλτραρίσματος ιστοσελίδων (web filtering) ώστε να εξασφαλίζεται συμμόρφωση με τις τρέχουσες επιχειρησιακές ανάγκες και τις απαιτήσεις ασφάλειας.",
+      "weight": 3,
+      "source_row": 114,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.1.6",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα υλοποιεί προηγμένες τεχνολογίες, όπως μηχανισμοί ανίχνευσης και πρόληψης εισβολών που επιτηρούν την κίνηση στο δίκτυο (intrusion detection/prevention systems IDS/IPS, Network Detection and Response) ανάλογα με το επίπεδο επικινδυνότητας και την κρισιμότητα των επιμέρους υποδικτύων ή ζωνών.",
+      "weight": 4,
+      "source_row": 115,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.1.7",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα εφαρμόζει κανόνες που αφορούν στην ασφαλή σύνδεση, στις απαιτήσεις αυθεντικοποίησης και στις διαδικασίες εξουσιοδότησης, για τον έλεγχο της πρόσβασης στο δίκτυο και στις δικτυακές της υπηρεσίες.",
+      "weight": 4,
+      "source_row": 116,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.1.8",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα εφαρμόζει κανόνες και τεχνολογίες για την αποτροπή σύνδεσης μη εξουσιοδοτημένων συσκευών στο εσωτερικό της δίκτυο.",
+      "weight": 3,
+      "source_row": 117,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.1.9",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα διαχωρίζει το εσωτερικό δίκτυο της σε διακριτά υποδίκτυα ή ζώνες (network segmentation, π.χ. VLANs, zones) ώστε να απομονώνονται κρίσιμα συστήματα ή υπηρεσίες, με βάση το βαθμό κρισιμότητας και ευαισθησίας των επιχειρηματικών λειτουργιών της και τα αποτελέσματα της αξιολόγησης κινδύνων.",
+      "weight": 5,
+      "source_row": 118,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.1.10",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα εφαρμόζει φιλτράρισμα της δικτυακής κίνησης μεταξύ των διακριτών υποδικτύων, με βάση τις απαιτήσεις ασφάλειας κάθε ζώνης.",
+      "weight": 4,
+      "source_row": 119,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.1.11",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα περιορίζει τις ανοικτές δικτυακές θύρες, τα πρωτόκολλα και τις δικτυακές υπηρεσίες της στον απολύτως απαραίτητο βαθμό, με βάση τις επιχειρηματικές της λειτουργίες.",
+      "weight": 4,
+      "source_row": 120,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.1.12",
+      "domain_code": "16",
+      "control_text_el": "Οι πολιτικές και διαδικασίες που αφορούν στην ασφάλεια δικτύων αξιολογούνται και, κατά περίπτωση, επικαιροποιούνται τακτικά σε προγραμματισμένα χρονικά διαστήματα (προτείνεται σε ετήσια βάση), καθώς και όταν λαμβάνουν χώρα σοβαρά περιστατικά κυβερνοασφάλειας ή σημαντικές αλλαγές στις λειτουργίες της οντότητας ή εφόσον έχει μεταβληθεί το τρέχον διεθνές περιβάλλον κυβερνοαπειλών.",
+      "weight": 4,
+      "source_row": 121,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.1.13",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα υλοποιεί τεχνολογίες φιλτραρίσματος που εμποδίζουν τη σύνδεση των συστημάτων δικτύου και πληροφοριών της με γνωστά κακόβουλα ονόματα χώρου (domains) και ιστοτόπους.",
+      "weight": 4,
+      "source_row": 122,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.2.1",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα υλοποιεί βέλτιστες πρακτικές όσον αφορά στην ασφάλεια του DNS (Domain Name System) και στην ασφαλή δρομολόγηση της δικτυακής κίνησης από και προς το δίκτυό της.",
+      "weight": 3,
+      "source_row": 124,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.3.1",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα εφαρμόζει κατάλληλα μέτρα και τεχνολογίες για την πρόληψη, ανίχνευση και απόκριση σε επιθέσεις άρνησης παροχής υπηρεσιών (Denial of Service – DoS) και κατανεμημένων επιθέσεων άρνησης υπηρεσιών (Distributed Denial of Service – DDoS), με στόχο τη διασφάλιση της διαθεσιμότητας κρίσιμων ψηφιακών υποδομών και υπηρεσιών.",
+      "weight": 3,
+      "source_row": 126,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.4.1",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα υλοποιεί τεχνολογίες προστασίας διαδικτυακών εφαρμογών Web Application Firewalls (WAF), για την ανίχνευση και αποτροπή επιθέσεων που εκμεταλλεύονται ευπάθειες εφαρμογών, συμπεριλαμβανομένων ενδεικτικά επιθέσεων τύπου SQL Injection, Cross-Site Scripting (XSS) και Remote Code Execution (RCE).",
+      "weight": 5,
+      "source_row": 128,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.5.1",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα υλοποιεί μηχανισμούς προστασίας εισερχόμενης και εξερχόμενης ηλεκτρονικής αλληλογραφίας, χρησιμοποιώντας λύσεις όπως email security gateways, anti-phishing φίλτρα και απομόνωσης (sandboxing) για επισυναπτόμενα αρχεία, με σκοπό την ανίχνευση και αποτροπή κακόβουλων μηνυμάτων και απειλών.",
+      "weight": 5,
+      "source_row": 130,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.5.2",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα εφαρμόζει τεχνολογίες αυθεντικοποίησης αποστολέα ηλεκτρονικού ταχυδρομείου, όπως SPF (Sender Policy Framework), DKIM (Domain Keys Identified Mail) και DMARC (Domain-based Message Authentication, Reporting & Conformance), για την πρόληψη περιπτώσεων spoofing και επιθέσεων ηλεκτρονικής απάτης (email fraud).",
+      "weight": 4,
+      "source_row": 131,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.6.1",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα διαθέτει πολιτική ασφάλειας υπηρεσιών νέφους (Cloud Security Policy), η οποία καθορίζει κανόνες και απαιτήσεις για την ασφαλή χρήση, συμμόρφωση και διαχείριση υπηρεσιών νέφους, διασφαλίζοντας την προστασία των δεδομένων.",
+      "weight": 5,
+      "source_row": 133,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.6.2",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα εφαρμόζει μηχανισμούς ισχυρής ταυτοποίησης (Strong Authentication) για την πρόσβαση σε υπηρεσίες νέφους (Cloud Services), χρησιμοποιώντας πολυπαραγοντική ταυτοποίηση (MFA) ή ισοδύναμα μέτρα, με στόχο τη διασφάλιση της αυθεντικότητας χρηστών και διαχειριστών και την αποτροπή μη εξουσιοδοτημένης πρόσβασης σε ευαίσθητους πόρους και δεδομένα.",
+      "weight": 5,
+      "source_row": 134,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.6.3",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα εφαρμόζει μηχανισμούς διαχείρισης ασφαλών ρυθμίσεων νέφους (Cloud Security Posture Management – CSPM) για τον εντοπισμό λανθασμένων ρυθμίσεων, τη διαχείριση παραμέτρων ασφαλείας και τη διασφάλιση της συνεχούς συμμόρφωσης με πολιτικές ασφάλειας και κανονιστικά πρότυπα στο περιβάλλον νέφους.",
+      "weight": 4,
+      "source_row": 135,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.7.1",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα εφαρμόζει κατάλληλα τεχνικά μέτρα προστασίας δεδομένων σύμφωνα με το σχήμα ταξινόμησης (classification scheme, π.χ. Δημόσια, Εσωτερικά, Εμπιστευτικά) των δεδομένων και με βάση τις αρχές των ελάχιστων προνομίων (least privilege), της ανάγκης γνώσης (need to know).",
+      "weight": 4,
+      "source_row": 137,
+      "applicability": "all"
+    },
+    {
+      "control_code": "16.7.2",
+      "domain_code": "16",
+      "control_text_el": "Η οντότητα υλοποιεί μηχανισμούς Πρόληψης Διαρροής Δεδομένων (Data Loss Prevention – DLP) σύμφωνα με την ταξινόμηση με σκοπό τον εντοπισμό και την αποτροπή μη εξουσιοδοτημένης διαρροής ή ακούσιας μεταφοράς ευαίσθητων ή εμπιστευτικών δεδομένων.",
+      "weight": 3,
+      "source_row": 138,
+      "applicability": "all"
+    },
+    {
+      "control_code": "17.1",
+      "domain_code": "17",
+      "control_text_el": "Η οντότητα υλοποιεί, σε σταθμούς εργασίας, διακομιστές (π.χ., Windows, Linux, κτλ.) και δικτυακές συσκευές, τεχνολογίες που ανιχνεύουν και εξουδετερώνουν κακόβουλο λογισμικό σε πραγματικό χρόνο. Οι ενημερώσεις των ως άνω τεχνολογιών εγκαθίστανται με αυτοματοποιημένο τρόπο και σε τακτική βάση για να ανιχνεύει νέες απειλές.",
+      "weight": 5,
+      "source_row": 140,
+      "applicability": "all"
+    },
+    {
+      "control_code": "17.2",
+      "domain_code": "17",
+      "control_text_el": "Η οντότητα υλοποιεί κανόνες και τεχνολογίες που ελέγχουν την εκτέλεση εφαρμογών και ανιχνεύουν μη εξουσιοδοτημένους τύπους λογισμικού σε σταθμούς εργασίας, διακομιστές και δικτυακές συσκευές.",
+      "weight": 3,
+      "source_row": 141,
+      "applicability": "all"
+    },
+    {
+      "control_code": "17.3",
+      "domain_code": "17",
+      "control_text_el": "Η οντότητα συντηρεί Λίστα Εγκεκριμένου Λογισμικού (Approved Software List) ώστε να μην επιτρέπεται η εγκατάσταση κάποιου λογισμικού εκτός της λίστας αυτής.",
+      "weight": 3,
+      "source_row": 142,
+      "applicability": "all"
+    },
+    {
+      "control_code": "17.4",
+      "domain_code": "17",
+      "control_text_el": "Η οντότητα μεριμνεί για τη χρήση μόνο υποστηριζόμενων φυλλομετρητών (web browsers) σε σταθμούς εργασίας χρηστών, για την τακτική ενημέρωσή τους, καθώς και για τον περιορισμό της εγκατάστασης σε αυτούς περιττών ή μη εξουσιοδοτημένων επεκτάσεων (extensions) τρίτων παρόχων.",
+      "weight": 2,
+      "source_row": 143,
+      "applicability": "all"
+    },
+    {
+      "control_code": "17.5",
+      "domain_code": "17",
+      "control_text_el": "Η οντότητα χρησιμοποιεί τεχνολογίες ανίχνευσης και απόκρισης (EDR/XDR) με δυνατότητα ανάλυσης συμπεριφοράς για την ανίχνευση ύποπτων δραστηριοτήτων τύπου ransomware. Να παρέχεται η δυνατότητα απομόνωσης σε περίπτωση εντοπισμού κακόβουλης δραστηριότητας.",
+      "weight": 4,
+      "source_row": 144,
+      "applicability": "all"
+    },
+    {
+      "control_code": "17.6",
+      "domain_code": "17",
+      "control_text_el": "Η οντότητα εφαρμόζει προηγμένες τεχνολογίες ανίχνευσης και αποτροπής κακόβουλου λογισμικού που βασίζονται σε ανάλυση συμπεριφοράς (behavioral analysis), τεχνικές απομόνωσης (sandboxing), και χρήση μηχανικής μάθησης (machine learning) για την εντοπισμό κακόβουλου λογισμικού μηδενικού χρόνου (0-day malware), ακόμα και όταν δεν υπάρχουν διαθέσιμες υπογραφές.",
+      "weight": 3,
+      "source_row": 145,
+      "applicability": "all"
+    },
+    {
+      "control_code": "18.1",
+      "domain_code": "18",
+      "control_text_el": "Η οντότητα διενεργεί, σε περιοδική βάση, προγράμματα εκπαίδευσης και ευαισθητοποίησης για το σύνολο του προσωπικού, καθώς και μελών του κατά περίπτωση ανώτατου οργάνου διοίκησης, σε θέματα κυβερνοασφάλειας, το οποίο περιλαμβάνει μηχανισμούς παρακολούθησης, συμμετοχής και αξιολόγησης κατανόησης (π.χ. quiz, εξετάσεις, πιστοποιήσεις).",
+      "weight": 5,
+      "source_row": 147,
+      "applicability": "all"
+    },
+    {
+      "control_code": "18.2",
+      "domain_code": "18",
+      "control_text_el": "Η οντότητα διενεργεί, σε περιοδική βάση (προτείνεται ετησίως), προγράμματα εκπαίδευσης σε θέματα κυβερνοασφάλειας για συγκεκριμένες κατηγορίες εργαζομένων, με βάση τον τεχνικά εξειδικευμένο ρόλο και τις αρμοδιότητές τους στη διαχείριση των συστημάτων δικτύου και πληροφοριών της οντότητας.",
+      "weight": 5,
+      "source_row": 148,
+      "applicability": "all"
+    },
+    {
+      "control_code": "18.3",
+      "domain_code": "18",
+      "control_text_el": "Η οντότητα διενεργεί, σε περιοδική βάση ασκήσεις προσομοίωσης (π.χ. phishing simulations) για να μετρηθεί η ετοιμότητα των χρηστών στην πράξη.",
+      "weight": 3,
+      "source_row": 149,
+      "applicability": "all"
+    },
+    {
+      "control_code": "18.4",
+      "domain_code": "18",
+      "control_text_el": "Τα προγράμματα εκπαίδευσης και ευαισθητοποίησης στην κυβερνοασφάλεια αξιολογούνται και, κατά περίπτωση, επικαιροποιούνται, λαμβάνοντας υπόψη αλλαγές σε κανονιστικές απαιτήσεις, μεταβολές στο τρέχον διεθνές περιβάλλον κυβερνοαπειλών, καθώς και τις τεχνολογικές εξελίξεις.",
+      "weight": 2,
+      "source_row": 150,
+      "applicability": "all"
+    },
+    {
+      "control_code": "19.1",
+      "domain_code": "19",
+      "control_text_el": "Η οντότητα έχει εκπονήσει γραπτή πολιτική και διαδικασίες που αφορούν στην κρυπτογραφία, με σκοπό τη διασφάλιση της εμπιστευτικότητας, αυθεντικότητας και ακεραιότητας των δεδομένων της, σε συμφωνία με το σχήμα ταξινόμησης των αγαθών και των δεδομένων, καθώς και τα αποτελέσματα της αποτίμησης επικινδυνότητας.",
+      "weight": 5,
+      "source_row": 152,
+      "applicability": "all"
+    },
+    {
+      "control_code": "19.2",
+      "domain_code": "19",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι τα δεδομένα που έχουν ταξινομηθεί ως αυξημένης κρισιμότητας και είναι αποθηκευμένα σε υπολογιστές τελικού χρήστη, νέφη, διακομιστές, αντίγραφα ασφάλειας αφαιρούμενα μέσα, εφαρμογές και βάσεις δεδομένων κρυπτογραφούνται (encryption at rest, π.χ. χρήση BitLocker, LUKS, EFS, κρυπτογράφηση βάσεων δεδομένων (TDE)).",
+      "weight": 5,
+      "source_row": 153,
+      "applicability": "all"
+    },
+    {
+      "control_code": "19.3",
+      "domain_code": "19",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι τα δεδομένα που έχουν ταξινομηθεί ως αυξημένης κρισιμότητας κρυπτογραφούνται κατά τη μεταφορά τους μέσω δικτύου (encryption in transit, χρήση πρωτοκόλλων όπως TLS 1.2/1.3 για ιστοσελίδες και εφαρμογές, κρυπτογραφημένα κανάλια VPN, SSH κ.λπ.).",
+      "weight": 5,
+      "source_row": 154,
+      "applicability": "all"
+    },
+    {
+      "control_code": "19.4",
+      "domain_code": "19",
+      "control_text_el": "Η οντότητα έχει θεσπίσει και εφαρμόζει διαδικασίες κρυπτογράφησης που καλύπτουν:\n(α) τα είδη και τις μεθόδους κρυπτογράφησης, καθώς και την επιλογή κατάλληλων πρωτοκόλλων και αλγορίθμων, σε συνάρτηση με το απαιτούμενο επίπεδο προστασίας και το καθορισμένο σχήμα ταξινόμησης των πληροφοριακών αγαθών και δεδομένων,\n(β) την προσέγγιση στη διαχείριση των κρυπτογραφικών κλειδιών και ψηφιακών πιστοποιητικών, περιλαμβάνοντας τις διαδικασίες δημιουργίας, διανομής, αποθήκευσης, αλλαγής και ανάκλησής τους.",
+      "weight": 4,
+      "source_row": 155,
+      "applicability": "all"
+    },
+    {
+      "control_code": "19.5",
+      "domain_code": "19",
+      "control_text_el": "Οι διαδικασίες που αφορούν στην κρυπτογραφία αξιολογούνται και, κατά περίπτωση, επικαιροποιούνται σε περιοδική βάση (προτείνεται ετησίως), λαμβάνοντας υπόψη τις εξελίξεις στις μεθόδους και τεχνολογίες κρυπτογράφησης.",
+      "weight": 4,
+      "source_row": 156,
+      "applicability": "all"
+    },
+    {
+      "control_code": "20.1",
+      "domain_code": "20",
+      "control_text_el": "Η οντότητα έχει εκπονήσει γραπτή πολιτική και διαδικασίες που αφορούν στον φυσικό έλεγχο πρόσβασης (physical access control) στην υποδομή της και στους χώρους που φιλοξενούν πληροφοριακά της συστήματα, καθώς και στην προστασία τους από φυσικούς και περιβαλλοντικούς κινδύνους.",
+      "weight": 5,
+      "source_row": 158,
+      "applicability": "all"
+    },
+    {
+      "control_code": "20.2",
+      "domain_code": "20",
+      "control_text_el": "Η οντότητα υλοποιεί επαρκή μέτρα φυσικής ασφάλειας και επίβλεψης στην περίμετρο των εγκαταστάσεών της, καθώς και, όπου απαιτείται, εσωτερικές διακριτές ζώνες προστασίας ανάλογες με τις απαιτήσεις ασφάλειας κάθε ζώνης.",
+      "weight": 4,
+      "source_row": 159,
+      "applicability": "all"
+    },
+    {
+      "control_code": "20.3",
+      "domain_code": "20",
+      "control_text_el": "Η φυσική πρόσβαση στους κρίσιμους χώρους (π.χ. data centers, server rooms) που φιλοξενούν κρίσιμα πληροφοριακά συστήματα της οντότητας περιορίζεται σε εξουσιοδοτημένο προσωπικό και με την εφαρμογή κατάλληλων μεθόδων ταυτοποίησης μέσω φυσικών μηχανισμών ασφαλείας, καταγραφής και επίβλεψης (κάρτες, βιομετρικά, κάμερες κ.λπ.).",
+      "weight": 5,
+      "source_row": 160,
+      "applicability": "all"
+    },
+    {
+      "control_code": "20.4",
+      "domain_code": "20",
+      "control_text_el": "Η οντότητα υλοποιεί επαρκή μέτρα παρακολούθησης φυσικής ασφάλειας (σύστημα συναγερμού, φύλακες κτλ.) με την καταγραφή επισκεπτών (π.χ., visitor logbook) σε κρίσιμους χώρους και παρακολούθηση μέσω CCTV.",
+      "weight": 5,
+      "source_row": 161,
+      "applicability": "all"
+    },
+    {
+      "control_code": "20.5",
+      "domain_code": "20",
+      "control_text_el": "Η οντότητα υλοποιεί επαρκή μέτρα προστασίας από φυσικούς και περιβαλλοντικούς κινδύνους, ιδίως όσον αφορά στις περιπτώσεις πυρκαγιάς, πλημμύρας, υγρασία/υπερθέρμανση, διακοπές ρεύματος και εγκληματικής δραστηριότητας (π.χ. UPS, πυρανίχνευση, αισθητήρες υγρασίας/θερμοκρασίας, γεννήτριες).",
+      "weight": 5,
+      "source_row": 162,
+      "applicability": "all"
+    },
+    {
+      "control_code": "20.6",
+      "domain_code": "20",
+      "control_text_el": "Η οντότητα υλοποιεί επαρκή μέτρα προστασίας και επίβλεψης των μηχανισμών και μέσων υποστήριξης της συνεχούς λειτουργίας των πληροφοριακών της συστημάτων, ιδίως όσον αφορά στα μέσα παροχής ηλεκτρισμού, νερού, εξαερισμού και κλιματισμού, από συμβάντα αστοχίας ή σοβαρής διατάραξης της λειτουργίας τους με την πραγματοποίηση τακτικών δοκιμων και κατάλληλης συντήρησης τους (π.χ. UPS, πυρανίχνευση, αισθητήρες υγρασίας/θερμοκρασίας, γεννήτριες).",
+      "weight": 5,
+      "source_row": 163,
+      "applicability": "all"
+    },
+    {
+      "control_code": "20.7",
+      "domain_code": "20",
+      "control_text_el": "Η πολιτική και οι διαδικασίες φυσικής και περιβαλλοντικής ασφάλειας αξιολογούνται και, κατά περίπτωση, επικαιροποιούνται τακτικά σε προγραμματισμένα χρονικά διαστήματα (προτείνεται ετησίως), καθώς και όταν λαμβάνουν χώρα σοβαρά περιστατικά φυσικής και περιβαλλοντικής ασφάλειας ή σημαντικές αλλαγές στις λειτουργίες της οντότητας.",
+      "weight": 4,
+      "source_row": 164,
+      "applicability": "all"
+    },
+    {
+      "control_code": "21.1",
+      "domain_code": "21",
+      "control_text_el": "Η οντότητα έχει θεσπίσει και εφαρμόζει πολιτική και διαδικασία διαχείρισης περιστατικών ασφάλειας πληροφοριών και κυβερνοασφάλειας. Στο πλαίσιο αυτό, έχουν αναπτυχθεί και τεκμηριωθεί Playbooks (πρότυπα σενάρια απόκρισης) για συγκεκριμένους τύπους περιστατικών, όπως επιθέσεις ransomware, επιθέσεις άρνησης υπηρεσίας (DDoS) και περιστατικά παραβίασης δεδομένων (Data Breach), διασφαλίζοντας την έγκαιρη, συντονισμένη και αποτελεσματική απόκριση.",
+      "weight": 5,
+      "source_row": 166,
+      "applicability": "all"
+    },
+    {
+      "control_code": "21.2",
+      "domain_code": "21",
+      "control_text_el": "Η πολιτική και οι διαδικασίες απόκρισης σε περιστατικά κυβερνοασφάλειας αξιολογούνται και, κατά περίπτωση, επικαιροποιούνται σε προγραμματισμένα χρονικά διαστήματα (προτείνεται ετησίως), καθώς και όταν λαμβάνουν χώρα σοβαρά περιστατικά κυβερνοασφάλειας ή σημαντικές αλλαγές στις λειτουργίες της οντότητας ή εφόσον έχει μεταβληθεί το τρέχον διεθνές περιβάλλον κυβερνοαπειλών.",
+      "weight": 4,
+      "source_row": 167,
+      "applicability": "all"
+    },
+    {
+      "control_code": "21.3",
+      "domain_code": "21",
+      "control_text_el": "Έχουν εγκριθεί από την ανώτατη διοίκηση οι διαδικασίες για τη διαχείριση και αναφορά περιστατικών ασφάλειας εντός των προβλεπόμενων χρονικών πλαισίων (αρχική ειδοποίηση εντός 24 ωρών, ενδιάμεση έκθεση εντός 72 ωρών, τελική έκθεση εντός 1 μηνός).",
+      "weight": 5,
+      "source_row": 168,
+      "applicability": "all"
+    },
+    {
+      "control_code": "21.4",
+      "domain_code": "21",
+      "control_text_el": "Η οντότητα έχει ορίσει τουλάχιστον έναν υπάλληλο από το προσωπικό της που διαχειρίζεται και συντονίζει τη διαδικασία απόκρισης σε περιστατικά κυβερνοασφάλειας.",
+      "weight": 4,
+      "source_row": 169,
+      "applicability": "all"
+    },
+    {
+      "control_code": "21.5",
+      "domain_code": "21",
+      "control_text_el": "Η οντότητα παραμετροποιεί τα συστήματα δικτύου και πληροφοριών της (διακομιστές, δικτυακές συσκευές, συσκευές χρηστών, συστήματα και εφαρμογές) ώστε να καταγράφουν δραστηριότητες (event logging) που σχετίζονται με αυτά και εξασφαλίζει ότι τα ρολόγια όλων των κρίσιμων συστημάτων συγχρονίζονται μέσω έμπιστου NTP server. Η εν λόγω καταγραφή αφορά ιδίως δραστηριότητες που σχετίζονται με ευαίσθητα δεδομένα και λογαριασμούς αυξημένων προνομίων.",
+      "weight": 4,
+      "source_row": 170,
+      "applicability": "all"
+    },
+    {
+      "control_code": "21.6",
+      "domain_code": "21",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι είναι ενεργοποιημένες οι καταγραφές συμβάντων (event logging) στο σύνολο της υποδομής και των υπηρεσιών συμπεριλαμβανομένων των υπηρεσιών cloud καθώς και ότι συλλέγονται και τηρούνται για προκαθορισμένη χρονική περίοδο με επαρκή μέσα προστασίας από μη εξουσιοδοτημένη πρόσβαση και παραποίηση.",
+      "weight": 5,
+      "source_row": 171,
+      "applicability": "all"
+    },
+    {
+      "control_code": "21.7",
+      "domain_code": "21",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι τα αρχεία καταγραφής συμβάντων (event logging) προωθούνται σε σύστημα διαχείρισης πληροφοριών και συμβάντων ασφαλείας (SIEM).",
+      "weight": 4,
+      "source_row": 172,
+      "applicability": "all"
+    },
+    {
+      "control_code": "21.8",
+      "domain_code": "21",
+      "control_text_el": "Η οντότητα διασφαλίζει τη συνεχή (24/7) παρακολούθηση, ανίχνευση και απόκριση σε περιστατικά ασφάλειας μέσω υπηρεσίας Επιχειρησιακού Κέντρου Ασφάλειας (Security Operation Center, SOC) με σκοπό τον εντοπισμό περιστατικών ασφαλείας.",
+      "weight": 4,
+      "source_row": 173,
+      "applicability": "all"
+    },
+    {
+      "control_code": "21.9",
+      "domain_code": "21",
+      "control_text_el": "Η οντότητα διασφαλίζει την αποτελεσματική λειτουργία του Κέντρου Επιχειρήσεων Ασφαλείας (SOC) μέσω της αξιοποίησης σύγχρονων Σύστημάτων  Διαχείρισης Πληροφοριών και Συμβάντων Ασφαλείας (SIEM), Ορχήστρωσης και Αυτοματοποιημένης Απόκρισης (SOAR) ή/και Εκτεταμένης Ανίχνευσης και Απόκρισης (XDR), με στόχο την αυτοματοποίηση διαδικασιών και την ταχεία απόκριση σε περιστατικά ασφαλείας σε πραγματικό χρόνο.",
+      "weight": 4,
+      "source_row": 174,
+      "applicability": "all"
+    },
+    {
+      "control_code": "21.10",
+      "domain_code": "21",
+      "control_text_el": "Η οντότητα αξιολογεί σε τακτική βάση (προτείνεται ετησίως) την αποτελεσματικότητα του SOC, λαμβάνοντας υπόψη δείκτες απόδοσης (KPIs) και ποιότητας (SLAs).",
+      "weight": 3,
+      "source_row": 175,
+      "applicability": "all"
+    },
+    {
+      "control_code": "21.11",
+      "domain_code": "21",
+      "control_text_el": "Η οντότητα διασφαλίζει τακτικά (προτείνεται ετησίως) ότι στην υπηρεσία SOC περιλαμβάνονται το σύνολο των συστημάτων και των υποδομών.",
+      "weight": 5,
+      "source_row": 176,
+      "applicability": "all"
+    },
+    {
+      "control_code": "21.12",
+      "domain_code": "21",
+      "control_text_el": "Η οντότητα αξιοποιεί υπηρεσία παροχής πληροφοριών απειλών (Threat Intelligence) από αξιόπιστες και επαληθευμένες πηγές. Η υπηρεσία αυτή παρέχεται σε συνεχή βάση και υποστηρίζει ενεργά τη λειτουργία του Κέντρου Επιχειρήσεων Ασφαλείας (SOC).",
+      "weight": 4,
+      "source_row": 177,
+      "applicability": "all"
+    },
+    {
+      "control_code": "21.13",
+      "domain_code": "21",
+      "control_text_el": "Η οντότητα εφαρμόζει διαδικασίες και τεχνολογίες διαχείρισης της επιφάνειας επίθεσης (Attack Surface Management – ASM) για την αναγνώριση, απογραφή και συνεχή παρακολούθηση των εκτεθειμένων ψηφιακών πόρων της. Παράλληλα, παρακολουθεί δημόσια διαθέσιμες πληροφορίες στο διαδίκτυο (Digital Risk Protection – DRP) για την έγκαιρη ανίχνευση πιθανών κινδύνων, όπως διαρροές δεδομένων (data leaks), κατάχρηση εμπορικού σήματος (brand abuse) και έκθεση διαπιστευτηρίων (credentials exposure).",
+      "weight": 3,
+      "source_row": 178,
+      "applicability": "all"
+    },
+    {
+      "control_code": "21.14",
+      "domain_code": "21",
+      "control_text_el": "Η οντότητα διαθέτει τη δυνατότητα κοινοποίησης επιλεγμένων και σχετικών πληροφοριών απειλών (Cyber Threat Intelligence – CTI) προς αρμόδιους φορείς και ομάδες αντιμετώπισης περιστατικών ασφαλείας (CSIRTs), όταν αυτό απαιτείται, με στόχο τη συλλογική βελτίωση της ασφάλειας και την ταχεία απόκριση σε ευρύτερες απειλές.",
+      "weight": 3,
+      "source_row": 179,
+      "applicability": "all"
+    },
+    {
+      "control_code": "22.1",
+      "domain_code": "22",
+      "control_text_el": "Η οντότητα διαθέτει πολιτική αποδεκτής χρήσης της τεχνητής νοημοσύνης που να καθορίζει πού και πώς μπορεί να αξιοποιείται η τεχνητή νοημοσύνη.",
+      "weight": 3,
+      "source_row": 181,
+      "applicability": "ai_use"
+    },
+    {
+      "control_code": "22.2",
+      "domain_code": "22",
+      "control_text_el": "Η οντότητα εφαρμόζει πολιτική που διασφαλίζει την ανθρώπινη εποπτεία και υπευθυνότητα σε συστήματα τεχνητής νοημοσύνης (AI) τα οποία ενδέχεται να επηρεάζουν τη λήψη αποφάσεων. Η πολιτική αυτή στοχεύει στην πρόληψη ακούσιων ή επιβλαβών συνεπειών και στην εξασφάλιση της διαφάνειας, της επεξηγησιμότητας και της υπευθυνότητας στη χρήση τεχνολογιών τεχνητής νοημοσύνης.",
+      "weight": 3,
+      "source_row": 182,
+      "applicability": "ai_use"
+    },
+    {
+      "control_code": "22.3",
+      "domain_code": "22",
+      "control_text_el": "Η οντότητα διασφαλίζει ότι οι αποφάσεις που παράγονται ή υποβοηθούνται από συστήματα τεχνητής νοημοσύνης (AI), ιδίως όταν αφορούν κρίσιμες λειτουργίες είναι επεξηγήσιμες και αιτιολογημένες (Explainable AI).",
+      "weight": 3,
+      "source_row": 183,
+      "applicability": "ai_use"
+    },
+    {
+      "control_code": "22.4",
+      "domain_code": "22",
+      "control_text_el": "Η οντότητα υιοθετεί μηχανισμούς καταγραφής (logging) για την τεκμηρίωση της λειτουργίας, της λήψης αποφάσεων και της αλληλεπίδρασης των συστημάτων τεχνητής νοημοσύνης (AI), με στόχο την ιχνηλασιμότητα, την απόδοση ευθύνης και την υποστήριξη της επεξηγησιμότητας.",
+      "weight": 3,
+      "source_row": 184,
+      "applicability": "ai_use"
+    },
+    {
+      "control_code": "23.1",
+      "domain_code": "23",
+      "control_text_el": "Η οντότητα διασφαλίζει την καταγραφή, τον διαχωρισμό και την προστασία των ειδικών υποδομών Τεχνολογιών Λειτουργίας (OT), Διαδικτύου των Πραγμάτων (IoT) ή Ιατρικών Συσκευών (IoMT), ανάλογα με τη φύση των δραστηριοτήτων της, αποτρέποντας μη εξουσιοδοτημένες διασυνδέσεις.",
+      "weight": 5,
+      "source_row": 186,
+      "applicability": "ot_iot_iomt_use"
+    },
+    {
+      "control_code": "23.2",
+      "domain_code": "23",
+      "control_text_el": "Η οντότητα εφαρμόζει πολιτική ελέγχου πρόσβασης, φυσικής και λογικής απομόνωσης, στα κρίσιμα δίκτυα και συστήματα OT, IoT και IoMT, αναλόγως του τύπου των υποδομών της.",
+      "weight": 5,
+      "source_row": 187,
+      "applicability": "ot_iot_iomt_use"
+    },
+    {
+      "control_code": "23.3",
+      "domain_code": "23",
+      "control_text_el": "Η οντότητα διατηρεί αναλυτική καταγραφή των συσκευών και των στοιχείων λογισμικού στις υποδομές OT, IoT και IoMT, συμπεριλαμβανομένων των εκδόσεων firmware και του κύκλου ζωής (lifecycle management).",
+      "weight": 5,
+      "source_row": 188,
+      "applicability": "ot_iot_iomt_use"
+    },
+    {
+      "control_code": "23.4",
+      "domain_code": "23",
+      "control_text_el": "Η οντότητα χρησιμοποιεί τεχνολογίες παρακολούθησης για την ανίχνευση ανωμαλιών, απειλών και επιθέσεων στις εξειδικευμένες υποδομές της.",
+      "weight": 5,
+      "source_row": 189,
+      "applicability": "ot_iot_iomt_use"
+    },
+    {
+      "control_code": "24.1",
+      "domain_code": "24",
+      "control_text_el": "Η οντότητα καταρτίζει και τηρεί λεπτομερές πλάνο διασφάλισης επιχειρησιακής συνέχειας και πλάνο ανάκαμψης από καταστροφή, βασισμένο στα αποτελέσματα της διαδικασίας αποτίμησης κινδύνων.",
+      "weight": 5,
+      "source_row": 191,
+      "applicability": "all"
+    },
+    {
+      "control_code": "24.2",
+      "domain_code": "24",
+      "control_text_el": "Η οντότητα διενεργεί, σε περιοδική βάση (προτείνεται ετησίως), διαδικασία ανάλυσης επιχειρηματικών επιπτώσεων (business impact analysis), με σκοπό την αναγνώριση και αξιολόγηση δυνητικών επιπτώσεων λόγω επέλευσης σοβαρών διαταράξεων στις επιχειρηματικές της λειτουργίες.",
+      "weight": 5,
+      "source_row": 192,
+      "applicability": "all"
+    },
+    {
+      "control_code": "24.3",
+      "domain_code": "24",
+      "control_text_el": "Το πλάνο διασφάλισης επιχειρησιακής συνέχειας και πλάνο ανάκαμψης από καταστροφή αξιολογείται και, κατά περίπτωση, επικαιροποιείται περιοδικά σε προγραμματισμένα χρονικά διαστήματα (προτείνεται σε ετήσια βάση),  καθώς και όταν λαμβάνουν χώρα σοβαρά περιστατικά κυβερνοασφάλειας ή σημαντικές αλλαγές στις λειτουργίες της οντότητας ή εφόσον έχει μεταβληθεί το τρέχον διεθνές περιβάλλον κυβερνοαπειλών.",
+      "weight": 4,
+      "source_row": 193,
+      "applicability": "all"
+    },
+    {
+      "control_code": "24.4",
+      "domain_code": "24",
+      "control_text_el": "Η οντότητα πραγματοποιεί τακτικές ασκήσεις και δοκιμές για την αξιολόγηση της αποτελεσματικότητας του Πλάνου Επιχειρησιακής Συνεχόμενης και του Πλάνου Ανάκαμψης από Καταστροφή.",
+      "weight": 4,
+      "source_row": 194,
+      "applicability": "all"
+    },
+    {
+      "control_code": "24.5",
+      "domain_code": "24",
+      "control_text_el": "Η οντότητα έχει υλοποιήσει εναλλακτικό τοποθεσία (Disaster Recovery Site) για όλες τις κρίσιμες υποδομές, λαμβάνοντας υπόψη τα αποτελέσματα της Ανάλυσης Επιχειρηματικών Επιπτώσεων (Business Impact Analysis - BIA). Η επιλογή των συστημάτων που υποστηρίζονται στο DR Site βασίζεται σε προκαθορισμένους δείκτες: Στόχο Σημείου Ανάκαμψης (Recovery Point Objective - RPO), Χρόνο Ανάκτησης (Recovery Time Objective - RTO) και  Μέγιστο Ανεκτό Διάστημα Διακοπής (Maximum Tolerable Period of Disruption - MTPD) διασφαλίζοντας τη συνέχεια κρίσιμων επιχειρησιακών λειτουργιών σε περίπτωση σοβαρής διακοπής ή καταστροφής.",
+      "weight": 5,
+      "source_row": 195,
+      "applicability": "all"
+    },
+    {
+      "control_code": "24.6",
+      "domain_code": "24",
+      "control_text_el": "Η οντότητα εκπονεί γραπτή πολιτική και διαδικασίες που αφορούν στη λήψη και ασφαλή διαχείριση των αντιγράφων ασφαλείας (backups) συστημάτων, εφαρμογών και δεδομένων.",
+      "weight": 5,
+      "source_row": 196,
+      "applicability": "all"
+    },
+    {
+      "control_code": "24.7",
+      "domain_code": "24",
+      "control_text_el": "Η οντότητα λαμβάνει και τηρεί αντίγραφα ασφαλείας συστημάτων, εφαρμογών και δεδομένων με αυτοματοποιημένο τρόπο, λαμβάνοντας υπόψη την ταξινόμηση της κρισιμότητάς τους και την πολιτική αντιγράφων ασφαλείας.",
+      "weight": 5,
+      "source_row": 197,
+      "applicability": "all"
+    },
+    {
+      "control_code": "24.8",
+      "domain_code": "24",
+      "control_text_el": "Η οντότητα τηρεί αντίγραφα ασφαλείας (backups) των κρίσιμων συστημάτων, εφαρμογών και δεδομένων με τρόπο που να διασφαλίζει τουλάχιστον μία offline (χωρίς σύνδεση στο δίκτυο) και offsite (σε φυσικά απομακρυσμένη τοποθεσία) εκδοχή τους.",
+      "weight": 5,
+      "source_row": 198,
+      "applicability": "all"
+    },
+    {
+      "control_code": "24.9",
+      "domain_code": "24",
+      "control_text_el": "Η οντότητα τηρεί αντίγραφα ασφαλείας (backups) των κρίσιμων συστημάτων, εφαρμογών και δεδομένων κρυπτογραφημένα.",
+      "weight": 5,
+      "source_row": 199,
+      "applicability": "all"
+    },
+    {
+      "control_code": "24.10",
+      "domain_code": "24",
+      "control_text_el": "Η οντότητα υλοποιεί κατάλληλα μέτρα για τον έλεγχο της φυσικής και λογικής πρόσβασης στα αντίγραφα ασφαλείας, σε αντιστοιχία με το σχήμα ταξινόμησης των αγαθών και των δεδομένων.",
+      "weight": 5,
+      "source_row": 200,
+      "applicability": "all"
+    },
+    {
+      "control_code": "24.11",
+      "domain_code": "24",
+      "control_text_el": "Η οντότητα διενεργεί σε περιοδική βάση δοκιμές επαναφοράς (restoration tests) των αντιγράφων ασφαλείας ώστε να διασφαλίζεται η αξιοπιστία και η αποτελεσματικότητα των διαδικασιών ανάκαμψης και η ακεραιότητα των αντιγράφων ασφαλείας.",
+      "weight": 4,
+      "source_row": 201,
+      "applicability": "all"
+    },
+    {
+      "control_code": "24.12",
+      "domain_code": "24",
+      "control_text_el": "Οι βασικές οντότητες, επιπλέον, καταρτίζουν και τηρούν διαδικασίες για τη διαχείριση κρίσεων σε περιπτώσεις ιδιαίτερα σοβαρών περιστατικών.",
+      "weight": 4,
+      "source_row": 202,
+      "applicability": "all"
+    },
+    {
+      "control_code": "24.13",
+      "domain_code": "24",
+      "control_text_el": "Οι βασικές οντότητες αξιολογούν και, κατά περίπτωση, επικαιροποιούν τις διαδικασίες διαχείρισης κρίσεων τακτικά σε προγραμματισμένα χρονικά διαστήματα (προτείνεται ετησίως), καθώς και όταν λαμβάνουν χώρα σοβαρά περιστατικά κυβερνοασφάλειας ή σημαντικές αλλαγές στις λειτουργίες της οντότητας ή εφόσον έχει μεταβληθεί το τρέχον διεθνές περιβάλλον κυβερνοαπειλών.",
+      "weight": 4,
+      "source_row": 203,
+      "applicability": "all"
+    },
+    {
+      "control_code": "24.14",
+      "domain_code": "24",
+      "control_text_el": "Η οντότητα διαθέτει και εφαρμόζει διαδικασία για συντήρηση εξοπλισμού, ώστε να υπάρχει σωστή διαχείριση και λειτουργία του εξοπλισμού που υποστηρίζει τα συστήματα και να μην υπάρχει κίνδυνος μη διαθεσιμότητας των συστημάτων λόγω σχετικών προβλημάτων.",
+      "weight": 3,
+      "source_row": 204,
+      "applicability": "all"
+    }
+  ],
+  "inference_mappings": [
+    {
+      "control_code": "1.1",
+      "question_code": "Q01",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "1.1",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "1.2",
+      "question_code": "Q01",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "1.2",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "1.3",
+      "question_code": "Q01",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "1.3",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "1.4",
+      "question_code": "Q01",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "1.4",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "1.5",
+      "question_code": "Q01",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "1.5",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "1.6",
+      "question_code": "Q01",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "1.6",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "2.1",
+      "question_code": "Q02",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "2.1",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "2.2",
+      "question_code": "Q02",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "2.2",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "2.3",
+      "question_code": "Q02",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "2.3",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "2.4",
+      "question_code": "Q02",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "2.4",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "2.5",
+      "question_code": "Q02",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "2.5",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "3.1",
+      "question_code": "Q03",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "3.2",
+      "question_code": "Q03",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "3.3",
+      "question_code": "Q03",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "4.1",
+      "question_code": "Q04",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "4.2",
+      "question_code": "Q04",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "4.3",
+      "question_code": "Q04",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "4.4",
+      "question_code": "Q04",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "5.1",
+      "question_code": "Q05",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "5.1",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "5.2",
+      "question_code": "Q05",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "5.2",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "5.3",
+      "question_code": "Q05",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "5.3",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "5.4",
+      "question_code": "Q05",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "5.4",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "6.1",
+      "question_code": "Q06",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "6.1",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "6.2",
+      "question_code": "Q06",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "6.2",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "6.3",
+      "question_code": "Q06",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "6.3",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "7.1",
+      "question_code": "Q07",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "7.2",
+      "question_code": "Q07",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "7.3",
+      "question_code": "Q07",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "7.4",
+      "question_code": "Q07",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "7.5",
+      "question_code": "Q07",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "8.1",
+      "question_code": "Q08",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "8.2",
+      "question_code": "Q08",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "8.3",
+      "question_code": "Q08",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "8.4",
+      "question_code": "Q08",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "8.5",
+      "question_code": "Q08",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "8.6",
+      "question_code": "Q08",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "8.7",
+      "question_code": "Q08",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "8.8",
+      "question_code": "Q08",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "8.9",
+      "question_code": "Q08",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "8.10",
+      "question_code": "Q08",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "9.1",
+      "question_code": "Q09",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "9.2",
+      "question_code": "Q09",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "9.3",
+      "question_code": "Q09",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "9.4",
+      "question_code": "Q09",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "9.5",
+      "question_code": "Q09",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "9.6",
+      "question_code": "Q09",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "9.7",
+      "question_code": "Q09",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "9.8",
+      "question_code": "Q09",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "9.9",
+      "question_code": "Q09",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "10.1",
+      "question_code": "Q10",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "10.2",
+      "question_code": "Q10",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "10.3",
+      "question_code": "Q10",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "10.4",
+      "question_code": "Q10",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "10.5",
+      "question_code": "Q10",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "10.6",
+      "question_code": "Q10",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "10.7",
+      "question_code": "Q10",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "10.8",
+      "question_code": "Q10",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "10.9",
+      "question_code": "Q10",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "10.10",
+      "question_code": "Q10",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "10.11",
+      "question_code": "Q10",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "11.1",
+      "question_code": "Q11",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "11.2",
+      "question_code": "Q11",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "11.3",
+      "question_code": "Q11",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "11.4",
+      "question_code": "Q11",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "12.1",
+      "question_code": "Q12",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "12.2",
+      "question_code": "Q12",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "12.3",
+      "question_code": "Q12",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "12.4",
+      "question_code": "Q12",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "12.5",
+      "question_code": "Q12",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "13.1",
+      "question_code": "Q13",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "13.2",
+      "question_code": "Q13",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "13.3",
+      "question_code": "Q13",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "13.4",
+      "question_code": "Q13",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "14.1",
+      "question_code": "Q14",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "14.2",
+      "question_code": "Q14",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "14.3",
+      "question_code": "Q14",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "14.4",
+      "question_code": "Q14",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "14.5",
+      "question_code": "Q14",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "14.6",
+      "question_code": "Q14",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "14.7",
+      "question_code": "Q14",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "14.8",
+      "question_code": "Q14",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "14.9",
+      "question_code": "Q14",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "15.1",
+      "question_code": "Q15",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "15.1",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "15.2",
+      "question_code": "Q15",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "15.2",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "15.3",
+      "question_code": "Q15",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "15.3",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "15.4",
+      "question_code": "Q15",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "15.4",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "15.5",
+      "question_code": "Q15",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "15.5",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "15.6",
+      "question_code": "Q15",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "15.6",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "16.1.1",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.1.2",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.1.3",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.1.4",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.1.5",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.1.6",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.1.7",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.1.8",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.1.9",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.1.10",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.1.11",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.1.12",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.1.13",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.2.1",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.3.1",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.4.1",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.5.1",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.5.2",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.6.1",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.6.2",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.6.3",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.7.1",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "16.7.2",
+      "question_code": "Q16",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "17.1",
+      "question_code": "Q17",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "17.2",
+      "question_code": "Q17",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "17.3",
+      "question_code": "Q17",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "17.4",
+      "question_code": "Q17",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "17.5",
+      "question_code": "Q17",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "17.6",
+      "question_code": "Q17",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "18.1",
+      "question_code": "Q18",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "18.2",
+      "question_code": "Q18",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "18.3",
+      "question_code": "Q18",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "18.4",
+      "question_code": "Q18",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "19.1",
+      "question_code": "Q19",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "19.2",
+      "question_code": "Q19",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "19.3",
+      "question_code": "Q19",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "19.4",
+      "question_code": "Q19",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "19.5",
+      "question_code": "Q19",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "20.1",
+      "question_code": "Q20",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "20.2",
+      "question_code": "Q20",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "20.3",
+      "question_code": "Q20",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "20.4",
+      "question_code": "Q20",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "20.5",
+      "question_code": "Q20",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "20.6",
+      "question_code": "Q20",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "20.7",
+      "question_code": "Q20",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.1",
+      "question_code": "Q21",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.1",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "21.2",
+      "question_code": "Q21",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.2",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "21.3",
+      "question_code": "Q21",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.3",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "21.4",
+      "question_code": "Q21",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.4",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "21.5",
+      "question_code": "Q21",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.5",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "21.6",
+      "question_code": "Q21",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.6",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "21.7",
+      "question_code": "Q21",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.7",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "21.8",
+      "question_code": "Q21",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.8",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "21.9",
+      "question_code": "Q21",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.9",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "21.10",
+      "question_code": "Q21",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.10",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "21.11",
+      "question_code": "Q21",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.11",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "21.12",
+      "question_code": "Q21",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.12",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "21.13",
+      "question_code": "Q21",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.13",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "21.14",
+      "question_code": "Q21",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "21.14",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "22.1",
+      "question_code": "Q22",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "22.2",
+      "question_code": "Q22",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "22.3",
+      "question_code": "Q22",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "22.4",
+      "question_code": "Q22",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "23.1",
+      "question_code": "Q23",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "23.2",
+      "question_code": "Q23",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "23.3",
+      "question_code": "Q23",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "23.4",
+      "question_code": "Q23",
+      "influence_weight": 1.0,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.1",
+      "question_code": "Q24",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.1",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "24.2",
+      "question_code": "Q24",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.2",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "24.3",
+      "question_code": "Q24",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.3",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "24.4",
+      "question_code": "Q24",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.4",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "24.5",
+      "question_code": "Q24",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.5",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "24.6",
+      "question_code": "Q24",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.6",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "24.7",
+      "question_code": "Q24",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.7",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "24.8",
+      "question_code": "Q24",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.8",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "24.9",
+      "question_code": "Q24",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.9",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "24.10",
+      "question_code": "Q24",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.10",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "24.11",
+      "question_code": "Q24",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.11",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "24.12",
+      "question_code": "Q24",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.12",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "24.13",
+      "question_code": "Q24",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.13",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    },
+    {
+      "control_code": "24.14",
+      "question_code": "Q24",
+      "influence_weight": 0.8,
+      "confidence": "high",
+      "rationale": "Primary thematic alignment between executive question and workbook control."
+    },
+    {
+      "control_code": "24.14",
+      "question_code": "Q25",
+      "influence_weight": 0.2,
+      "confidence": "low",
+      "rationale": "Cross-cutting measurement and continuous-improvement signal; secondary inference relative to the primary domain question."
+    }
+  ],
+  "applicability_rules": [
+    {
+      "rule_code": "AI_USE",
+      "description": "Domain 22 controls are N/A when material AI use is No. When Unsure, controls remain applicable and receive applicability uncertainty.",
+      "profile_field": "ai_use",
+      "no_action": "exclude",
+      "unsure_action": "applicable_with_uncertainty"
+    },
+    {
+      "rule_code": "OT_IOT_IOMT_USE",
+      "description": "Domain 23 controls are N/A when OT/IoT/IoMT use is No. When Unsure, controls remain applicable and receive applicability uncertainty.",
+      "profile_field": "ot_iot_iomt_use",
+      "no_action": "exclude",
+      "unsure_action": "applicable_with_uncertainty"
+    },
+    {
+      "rule_code": "SOFTWARE_DEVELOPMENT",
+      "description": "Controls 12.1–12.5 are N/A when software development is No. When Unsure, they remain applicable, mapping confidence is reduced one tier, and applicability uncertainty is applied.",
+      "profile_field": "software_development",
+      "no_action": "exclude",
+      "unsure_action": "applicable_with_uncertainty"
+    }
+  ],
+  "scoring": {
+    "control_estimate": "Weighted average of mapped question maturity values using influence weights.",
+    "domain_score": "Weighted average of applicable control estimates using workbook control weights.",
+    "overall_score": "Weighted average of applicable control estimates using workbook control weights.",
+    "confidence": {
+      "high_share_definition": "sum(control_weight × influence_weight for applicable high-confidence mappings) / sum(control_weight × influence_weight for all applicable mappings)",
+      "unresolved_applicability_share_definition": "sum(control_weight for controls affected by an Unsure applicability field) / sum(control_weight for all applicable controls)",
+      "bands": [
+        {
+          "label": "High",
+          "rule": "high_share > 0.80 AND unresolved_share < 0.05"
+        },
+        {
+          "label": "Medium",
+          "rule": "high_share >= 0.60 AND unresolved_share < 0.15"
+        },
+        {
+          "label": "Low",
+          "rule": "otherwise"
+        }
+      ],
+      "applicability_uncertainty": {
+        "meaningful_threshold": 0.05,
+        "substantial_threshold": 0.15,
+        "effect": "Affected controls remain applicable but receive an independent Normal(0, 7.5) applicability-uncertainty term during Monte Carlo."
+      }
+    },
+    "likely_range": {
+      "method": "Monte Carlo, 5000 iterations; 10th–90th percentiles.",
+      "question_uncertainty_sd": 7.5,
+      "mapping_uncertainty_sd": {
+        "high": 3.0,
+        "medium": 7.5,
+        "low": 12.5
+      },
+      "mapping_uncertainty_target": "Perturb each mapping's implied maturity contribution, not its influence weight.",
+      "question_sampling": "Sample each answered question once per iteration from Normal(answer_maturity, 7.5), bounded to 0–100; reuse that sampled value for all mappings of that question.",
+      "applicability_sampling": "For each applicable control affected by an Unsure applicability field, add independent Normal(0, 7.5) uncertainty to the control estimate.",
+      "percentiles": {
+        "low": 0.1,
+        "high": 0.9
+      },
+      "range_enforcement": "range_low=min(P10, deterministic_score); range_high=max(P90, deterministic_score); clamp both to 0–100.",
+      "label": "Likely Range, not statistical confidence interval."
+    },
+    "readiness_bands": [
+      {
+        "min": 0,
+        "max": 24.99,
+        "label": "Critical Gap"
+      },
+      {
+        "min": 25,
+        "max": 44.99,
+        "label": "Early Stage"
+      },
+      {
+        "min": 45,
+        "max": 64.99,
+        "label": "Developing"
+      },
+      {
+        "min": 65,
+        "max": 79.99,
+        "label": "Substantially Ready"
+      },
+      {
+        "min": 80,
+        "max": 100,
+        "label": "Advanced Readiness"
+      }
+    ],
+    "interpretation_thresholds": {
+      "strength_domain_score_min": 75,
+      "gap_domain_score_max_exclusive": 45,
+      "recommendation_domain_score_max_exclusive": 65,
+      "critical_gap_domain_score_max_exclusive": 40
+    }
+  },
+  "control_id_correction": {
+    "previous_duplicate": "24.1",
+    "corrected_control": "24.10",
+    "domain": "24",
+    "source_row": 200
+  },
+  "interpretation_catalog": {
+    "source": "Product-generated interpretation layer; not source-workbook text and not a legal/regulatory threshold.",
+    "rules": {
+      "strength": "Domain score >=75",
+      "gap": "Domain score <45",
+      "recommendation": "Domain score <65",
+      "critical_gap": "Designated critical domain score <40"
+    },
+    "critical_domains": {
+      "10": {
+        "theme": "Identity, privileged access and access control",
+        "reason": "High-impact foundational access-control capability."
+      },
+      "14": {
+        "theme": "Vulnerability management and disclosure",
+        "reason": "High-impact preventive exposure-management capability."
+      },
+      "21": {
+        "theme": "Security incident management and reporting",
+        "reason": "High-impact detection, response and reporting capability."
+      },
+      "24": {
+        "theme": "Business continuity and crisis management",
+        "reason": "High-impact resilience and recovery capability."
+      }
+    },
+    "domain_copy": {
+      "1": {
+        "strength": "Top Management Obligations & Accountability: comparatively mature capability based on the executive assessment.",
+        "gap": "Top Management Obligations & Accountability: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of top management obligations & accountability, with evidence-based remediation planning."
+      },
+      "2": {
+        "strength": "Risk Management Framework: comparatively mature capability based on the executive assessment.",
+        "gap": "Risk Management Framework: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of risk management framework, with evidence-based remediation planning."
+      },
+      "3": {
+        "strength": "Information Security Policies & Procedures: comparatively mature capability based on the executive assessment.",
+        "gap": "Information Security Policies & Procedures: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of information security policies & procedures, with evidence-based remediation planning."
+      },
+      "4": {
+        "strength": "Roles, Responsibilities & Authorities: comparatively mature capability based on the executive assessment.",
+        "gap": "Roles, Responsibilities & Authorities: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of roles, responsibilities & authorities, with evidence-based remediation planning."
+      },
+      "5": {
+        "strength": "Independent Information Security Audit: comparatively mature capability based on the executive assessment.",
+        "gap": "Independent Information Security Audit: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of independent information security audit, with evidence-based remediation planning."
+      },
+      "6": {
+        "strength": "Compliance Monitoring: comparatively mature capability based on the executive assessment.",
+        "gap": "Compliance Monitoring: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of compliance monitoring, with evidence-based remediation planning."
+      },
+      "7": {
+        "strength": "Human Resources Security: comparatively mature capability based on the executive assessment.",
+        "gap": "Human Resources Security: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of human resources security, with evidence-based remediation planning."
+      },
+      "8": {
+        "strength": "Hardware & Software Asset Management: comparatively mature capability based on the executive assessment.",
+        "gap": "Hardware & Software Asset Management: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of hardware & software asset management, with evidence-based remediation planning."
+      },
+      "9": {
+        "strength": "Supply Chain Security Management: comparatively mature capability based on the executive assessment.",
+        "gap": "Supply Chain Security Management: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of supply chain security management, with evidence-based remediation planning."
+      },
+      "10": {
+        "strength": "Identity, Authentication & Access Control: comparatively mature capability based on the executive assessment.",
+        "gap": "Identity, Authentication & Access Control: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of identity, authentication & access control, with evidence-based remediation planning."
+      },
+      "11": {
+        "strength": "Secure Configuration of Hardware, Software, Services & Networks: comparatively mature capability based on the executive assessment.",
+        "gap": "Secure Configuration of Hardware, Software, Services & Networks: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of secure configuration of hardware, software, services & networks, with evidence-based remediation planning."
+      },
+      "12": {
+        "strength": "Secure Application Development: comparatively mature capability based on the executive assessment.",
+        "gap": "Secure Application Development: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of secure application development, with evidence-based remediation planning."
+      },
+      "13": {
+        "strength": "Change Management: comparatively mature capability based on the executive assessment.",
+        "gap": "Change Management: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of change management, with evidence-based remediation planning."
+      },
+      "14": {
+        "strength": "Vulnerability Management & Disclosure: comparatively mature capability based on the executive assessment.",
+        "gap": "Vulnerability Management & Disclosure: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of vulnerability management & disclosure, with evidence-based remediation planning."
+      },
+      "15": {
+        "strength": "Effectiveness Assessment of Cybersecurity Risk Measures: comparatively mature capability based on the executive assessment.",
+        "gap": "Effectiveness Assessment of Cybersecurity Risk Measures: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of effectiveness assessment of cybersecurity risk measures, with evidence-based remediation planning."
+      },
+      "16": {
+        "strength": "Network, Infrastructure & Cloud Services Security: comparatively mature capability based on the executive assessment.",
+        "gap": "Network, Infrastructure & Cloud Services Security: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of network, infrastructure & cloud services security, with evidence-based remediation planning."
+      },
+      "17": {
+        "strength": "Malware Protection: comparatively mature capability based on the executive assessment.",
+        "gap": "Malware Protection: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of malware protection, with evidence-based remediation planning."
+      },
+      "18": {
+        "strength": "Cybersecurity Training & Awareness: comparatively mature capability based on the executive assessment.",
+        "gap": "Cybersecurity Training & Awareness: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of cybersecurity training & awareness, with evidence-based remediation planning."
+      },
+      "19": {
+        "strength": "Cryptography: comparatively mature capability based on the executive assessment.",
+        "gap": "Cryptography: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of cryptography, with evidence-based remediation planning."
+      },
+      "20": {
+        "strength": "Physical & Environmental Security: comparatively mature capability based on the executive assessment.",
+        "gap": "Physical & Environmental Security: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of physical & environmental security, with evidence-based remediation planning."
+      },
+      "21": {
+        "strength": "Security Incident Management & Reporting Obligations: comparatively mature capability based on the executive assessment.",
+        "gap": "Security Incident Management & Reporting Obligations: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of security incident management & reporting obligations, with evidence-based remediation planning."
+      },
+      "22": {
+        "strength": "AI Security: comparatively mature capability based on the executive assessment.",
+        "gap": "AI Security: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of ai security, with evidence-based remediation planning."
+      },
+      "23": {
+        "strength": "OT, IoT & IoMT Security: comparatively mature capability based on the executive assessment.",
+        "gap": "OT, IoT & IoMT Security: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of ot, iot & iomt security, with evidence-based remediation planning."
+      },
+      "24": {
+        "strength": "Business Continuity & Crisis Management: comparatively mature capability based on the executive assessment.",
+        "gap": "Business Continuity & Crisis Management: comparatively weak capability requiring management attention.",
+        "recommendation": "Prioritize improvement of business continuity & crisis management, with evidence-based remediation planning."
+      }
+    }
+  },
+  "organization_profile": {
+    "entity_type_options": [
+      "Essential",
+      "Important",
+      "Unknown"
+    ],
+    "note": "User-provided profile field; not a legal classification determination."
+  }
+}
